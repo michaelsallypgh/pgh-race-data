@@ -1,0 +1,174 @@
+{
+  "about": "Races that register outside RunSignUp (UltraSignup, Race Roster, organizers' own sites). Dated entries join the calendar; date null puts a race in the 'Dates to be announced' box. An entry with a spotlight block is featured at the top of the race calendar and homepage until its last day passes. Edit here; the next daily build picks it up.",
+  "races": [
+    {
+      "name": "DICK'S Sporting Goods Pittsburgh Marathon & UPMC Health Plan Pittsburgh Half Marathon",
+      "match": "Pittsburgh Marathon",
+      "date": "2027-05-02",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "distances": [
+        "13.1 Mi",
+        "26.2 Mi"
+      ],
+      "url": "https://raceroster.com/events/2027/125449/2027-dicks-sporting-goods-pittsburgh-marathon-weekend",
+      "source": "P3R race page and Race Roster (checked 2026-12-09): Marathon Weekend May 1-2, 2027, registration open; marathon and half on Sunday, May 2",
+      "spotlight": {
+        "eyebrow": "Featured race",
+        "title": "DICK'S Sporting Goods Pittsburgh Marathon Weekend",
+        "when": "Saturday–Sunday, May 1–2, 2027 · Marathon and half marathon on Sunday, May 2",
+        "start": "2027-05-01",
+        "end": "2027-05-02",
+        "events": [
+          "Marathon",
+          "Half Marathon",
+          "Half Marathon Walking Division",
+          "BACK Half Marathon",
+          "Marathon Relay"
+        ],
+        "facts": [
+          "Pittsburgh hosts the 2027 USATF Half Marathon Championships, run with the half marathon on May 2 (P3R announcement, March 19, 2026).",
+          "P3R reported a record of more than 52,000 participants across the 2026 weekend (P3R race recap, May 3, 2026).",
+          "Entry fees rise in tiers as race day nears. The 2026 cycle had several increases, including one on January 15, so check current prices on the official site."
+        ],
+        "register": "https://raceroster.com/events/2027/125449/2027-dicks-sporting-goods-pittsburgh-marathon-weekend",
+        "links": [
+          [
+            "Course & race guide",
+            "pittsburgh-marathon-guide.html"
+          ],
+          [
+            "Mile-by-mile pacing strategy",
+            "pittsburgh-marathon-course-strategy.html"
+          ],
+          [
+            "Training for a first half",
+            "first-half-marathon-pittsburgh.html"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Hell Hath No Flurry (5-mile trail loops, up to 50K)",
+      "match": "Hell Hath No Flurry",
+      "date": "2027-01-02",
+      "city": "Settlers Cabin Park, Pittsburgh",
+      "state": "PA",
+      "distances": [
+        "5 Mi",
+        "50K"
+      ],
+      "url": "https://runsignup.com/Race/PA/Pittsburgh/HellHathNoFlurry",
+      "source": "RunSignUp race page (checked 2026-12-09): Sat Jan 2, 2027, 6 AM-noon, Algonquin Grove; free entry, donation suggested"
+    },
+    {
+      "name": "Northside Nemesis (15.8-mile trail run)",
+      "match": "Northside Nemesis",
+      "date": "2027-03-06",
+      "city": "Millvale Riverfront Park, Pittsburgh",
+      "state": "PA",
+      "distances": [
+        "15.8 Mi"
+      ],
+      "url": "https://runsignup.com/Race/PA/Pittsburgh/NorthsideNemesis",
+      "source": "RunSignUp race page (checked 2026-12-09): Sat Mar 6, 2027; registration open; free entry"
+    },
+    {
+      "name": "Rise Up Hero Trail Runs at Settlers Cabin Park",
+      "match": "Rise Up Hero",
+      "date": "2027-04-18",
+      "city": "Settlers Cabin Park, Robinson Township",
+      "state": "PA",
+      "distances": [
+        "5K",
+        "8 Mi",
+        "25K",
+        "50K"
+      ],
+      "url": "https://runsignup.com/Race/PA/Pittsburgh/LastTrailStandingRiseUpHero",
+      "source": "RunSignUp race page (checked 2026-12-09): Sun Apr 18, 2027; registration deadline Apr 18, 2027 7:15 AM"
+    },
+    {
+      "name": "Tapped For Sap 25K+ Trail Race",
+      "match": "Tapped For Sap",
+      "date": "2027-04-24",
+      "city": "Brady's Run Park, Beaver Falls",
+      "state": "PA",
+      "distances": [
+        "25K"
+      ],
+      "url": "https://runsignup.com/Race/PA/BeaverFalls/TappedForSapKTrailRace",
+      "source": "RunSignUp race page (checked 2026-12-09): Sat Apr 24, 2027, 8:00 AM; $50 until Feb 28, 2027; 300-runner cap"
+    },
+    {
+      "name": "Glacier Ridge Ultramarathon and Trail Race (50 Mi, 50K, 20 Mi)",
+      "match": "Glacier Ridge",
+      "date": "2027-05-08",
+      "city": "Moraine State Park, Portersville",
+      "state": "PA",
+      "distances": [
+        "20 Mi",
+        "50K",
+        "50 Mi"
+      ],
+      "url": "https://ultrasignup.com/register.aspx?did=147064",
+      "source": "UltraSignup event page (checked 2026-12-09): Sat May 8, 2027, McDanels Boat Launch; registration open, closes May 6, 2027; prices rise after Feb 14"
+    },
+    {
+      "name": "OUTLAST Pittsburgh (6-hour trail challenge)",
+      "match": "OUTLAST",
+      "date": "2027-05-29",
+      "city": "North Park, Gibsonia",
+      "state": "PA",
+      "distances": [
+        "5K laps, 6 hours"
+      ],
+      "url": "https://runsignup.com/Race/PA/Gibsonia/OUTLASTPITTSBURGH",
+      "source": "RunSignUp race page: Sat May 29, 2027, 7 AM-1 PM; one 5K lap per hour; $90 early bird through Feb 28, 2027"
+    },
+    {
+      "name": "Rachel Carson Trail Challenge (37, 19 & 7 miles)",
+      "date": "2027-06-19",
+      "city": "Harrison Hills Park to North Park",
+      "state": "PA",
+      "distances": [
+        "7 Mi",
+        "19 Mi",
+        "37 Mi"
+      ],
+      "url": "https://www.rachelcarsontrails.org/challenge",
+      "source": "Rachel Carson Trails Conservancy challenge page (checked 2026-12-09): June 19, 2027; registration opens March 1, 2027"
+    },
+    {
+      "name": "Steel City Human vs Horse (Half Marathon, 50K & 50 Mile)",
+      "date": "2027-07-31",
+      "city": "Hillman State Park, Burgettstown",
+      "state": "PA",
+      "distances": [
+        "13.1 Mi",
+        "50K",
+        "50 Mi"
+      ],
+      "url": "https://ultrasignup.com/register.aspx?did=143461",
+      "source": "UltraSignup event page (checked 2026-12-09): Sat Jul 31, 2027; half marathon, 50K, 50 mile and 50-mile relay; registration opens Jan 1, 2027"
+    },
+    {
+      "name": "Richard S. Caliguiri City of Pittsburgh Great Race (10K & 5K)",
+      "date": "2027-09-26",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "distances": [
+        "5K",
+        "10K"
+      ],
+      "url": "https://www.rungreatrace.com",
+      "source": "RunGreatRace.com (checked 2026-12-09): One GREAT Weekend September 25-26, 2027; Register button links to 2027 Race Roster event"
+    },
+    {
+      "name": "EQT Pittsburgh 10 Miler & 10K",
+      "date": null,
+      "url": "https://p3r.org",
+      "note": "November. P3R sets the date after the Steelers schedule is released (2026: Nov 8)."
+    }
+  ]
+}
