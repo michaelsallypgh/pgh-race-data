@@ -12,7 +12,7 @@
         "26.2 Mi"
       ],
       "url": "https://raceroster.com/events/2027/125449/2027-dicks-sporting-goods-pittsburgh-marathon-weekend",
-      "source": "Race Roster event page and P3R site (checked 2026-12-10): Marathon Weekend May 1-2, 2027; Race Roster page carries Register buttons; marathon and half on Sunday, May 2",
+      "source": "Race Roster event page (checked 2026-12-11): Marathon Weekend May 1-2, 2027, Register button live; P3R site (checked 2026-12-10): marathon and half on Sunday, May 2",
       "spotlight": {
         "eyebrow": "Featured race",
         "title": "DICK'S Sporting Goods Pittsburgh Marathon Weekend",
@@ -98,7 +98,7 @@
         "5K"
       ],
       "url": "https://p3r.org/races/pittsburgh-parade-day-dash",
-      "source": "P3R race page (checked 2026-12-10): March 13, 2027, third annual, run ahead of the St. Patrick's Day parade; 2027 registration not yet open (mailing list for launch)"
+      "source": "P3R race page (checked 2026-12-11): March 13, 2027, third annual, run ahead of the St. Patrick's Day parade; 2027 registration not yet open (mailing list for launch)"
     },
     {
       "name": "Rise Up Hero Trail Runs at Settlers Cabin Park",
@@ -154,7 +154,7 @@
         "50 Mi"
       ],
       "url": "https://ultrasignup.com/register.aspx?did=147064",
-      "source": "UltraSignup event page (checked 2026-12-10): Sat May 8, 2027, McDanels Boat Launch; 50 Mi, 50 Mi relay, 50K, 20 Mi; registration closes May 6, 2027"
+      "source": "UltraSignup event page (checked 2026-12-11): Sat May 8, 2027, McDanels Launch, Moraine State Park; 50 Mi, 50 Mi relay, 50K, 20 Mi; entry fees step up after Feb 14, 2027; registration closes May 6, 2027"
     },
     {
       "name": "OUTLAST Pittsburgh (6-hour trail challenge)",
@@ -169,6 +169,20 @@
       "source": "RunSignUp race page (checked 2026-12-10): Sat May 29, 2027, 7 AM-1 PM; one 5K lap per hour; $90 early bird through Feb 28, 2027"
     },
     {
+      "name": "Ogden Newspapers Half Marathon Classic (WVU Medicine Wellness Weekend)",
+      "match": "Ogden Newspapers",
+      "date": "2027-05-29",
+      "city": "Main Street, Wheeling",
+      "state": "WV",
+      "distances": [
+        "1 Mi",
+        "5K",
+        "13.1 Mi"
+      ],
+      "url": "https://runsignup.com/Race/WV/Wheeling/OgdenNewspapersHalfMarathonClassic",
+      "source": "RunSignUp race page (checked 2026-12-11): Sat May 29, 2027; half marathon run and walk 7:10 AM, 5K 7:40 AM, 1-mile fun run 8:00 AM; sign-up live; half and 5K prices rise after Jan 31, 2027"
+    },
+    {
       "name": "Laurel Highlands Ultra (70.5 Mi & 50K) · 70.5 is a Western States qualifier",
       "match": "Laurel Highlands",
       "date": "2027-06-12",
@@ -179,7 +193,7 @@
         "70.5 Mi"
       ],
       "url": "https://ultrasignup.com/register.aspx?eid=55",
-      "source": "UltraSignup event page (checked 2026-12-10): Sat Jun 12, 2027; starts in Ohiopyle; 70.5 Mi, 50K and relays; registration closes Jun 10, 2027. Western States qualifying-race list (wser.org, checked 2026-12-09) includes Laurel Highlands 70.5M, June 2027, 22-hour limit"
+      "source": "UltraSignup event page (checked 2026-12-11): Sat Jun 12, 2027; starts at Laurel Ridge State Park, Ohiopyle; 50K and relay entries open, 70.5 Mi solo showed only a few spots left in its current entry window; fees rise after Mar 31, 2027; registration closes Jun 10, 2027. Western States qualifying-race list (wser.org, checked 2026-12-09) includes Laurel Highlands 70.5M, June 2027, 22-hour limit"
     },
     {
       "name": "Rachel Carson Trail Challenge (37, 19 & 7 miles)",
@@ -192,7 +206,7 @@
         "37 Mi"
       ],
       "url": "https://www.rachelcarsontrails.org/challenge",
-      "source": "Rachel Carson Trails Conservancy challenge page (checked 2026-12-10): June 19, 2027; 37-, 19- and 7-mile options finishing at North Park; registration opens March 1, 2027"
+      "source": "Rachel Carson Trails Conservancy challenge page (checked 2026-12-11): 30th Challenge on June 19, 2027; 37-mile route from Harrison Hills Park plus 19- and 7-mile options, all finishing at North Park; registration opens March 1, 2027"
     },
     {
       "name": "Hell Hath No Hurry (10K, 30K, 50K & 50 Mile trail)",
@@ -207,7 +221,7 @@
         "50 Mi"
       ],
       "url": "https://www.hellhathnohurry.org/",
-      "source": "Organizer site (checked 2026-12-10): June 26, 2027, Cayuga Shelter start/finish; 50-mile solo and relay, 50K, 30K, 10K. Registration runs on RunSignUp, which still shows the 2026 race; 2027 sign-up not yet posted"
+      "source": "Organizer site (checked 2026-12-11): June 26, 2027, Cayuga Shelter start/finish; 50-mile solo and relay, 50K, 30K, 10K. Registration runs on RunSignUp, which still shows the June 27, 2026 race; 2027 sign-up not yet posted"
     },
     {
       "name": "Steel City Human vs Horse (Half Marathon, 50K & 50 Mile)",
@@ -220,7 +234,18 @@
         "50 Mi"
       ],
       "url": "https://ultrasignup.com/register.aspx?did=143461",
-      "source": "UltraSignup event page (checked 2026-12-10): Sat Jul 31, 2027; half marathon, 50K, 50 mile and 50-mile relay; registration opens Jan 1, 2027"
+      "source": "UltraSignup event page (checked 2026-12-11): Sat Jul 31, 2027, Hillman State Park; runners share the course with AERC endurance riders; half marathon, 50K, 50 mile and 50-mile relay; registration opens Jan 1, 2027"
+    },
+    {
+      "name": "Baker Trail UltraChallenge (50 Mi, Central section)",
+      "date": "2027-08-28",
+      "city": "Baker Trail, finishing near Smicksburg",
+      "state": "PA",
+      "distances": [
+        "50 Mi"
+      ],
+      "url": "https://ultrasignup.com/register.aspx?did=144111",
+      "source": "UltraSignup event page (checked 2026-12-11): Sat Aug 28, 2027, 6:30 AM; 50-mile point-to-point on the Central section, solo or relay teams up to 5; 14-hour cutoff; registration opens Jan 8, 2027. Run by the Rachel Carson Trails Conservancy, whose own page still shows the 2026 race"
     },
     {
       "name": "Richard S. Caliguiri City of Pittsburgh Great Race (10K & 5K)",
@@ -232,14 +257,14 @@
         "10K"
       ],
       "url": "https://www.rungreatrace.com",
-      "source": "RunGreatRace.com and P3R site (checked 2026-12-10): One GREAT Weekend September 25-26, 2027; 2027 Race Roster event lists the 5K and 10K, online registration not open at time of check"
+      "source": "RunGreatRace.com (checked 2026-12-11): One GREAT Weekend September 25-26, 2027, the 50th Great Race; the 2027 Race Roster event lists the 5K and 10K but showed online registration closed at time of check"
     },
     {
       "name": "EQT Pittsburgh 10 Miler & 10K",
       "date": null,
       "url": "https://raceroster.com/events/2027/166502/2027-eqt-pittsburgh-10-miler-and-10k",
       "note": "Early November, starting at Station Square. The 2027 Race Roster page says the date will be announced in May 2027 (2026 race: Nov 8).",
-      "source": "Race Roster 2027 event page (checked 2026-12-10): 10 Miler and 10K; date to be announced May 2027; registration not open"
+      "source": "Race Roster 2027 event page (checked 2026-12-11): 10 Miler and 10K from Station Square; date to be announced May 2027; online registration closed, reopening in June"
     }
   ]
 }
