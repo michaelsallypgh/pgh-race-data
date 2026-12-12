@@ -12,7 +12,7 @@
         "26.2 Mi"
       ],
       "url": "https://raceroster.com/events/2027/125449/2027-dicks-sporting-goods-pittsburgh-marathon-weekend",
-      "source": "Race Roster event page (checked 2026-12-11): Marathon Weekend May 1-2, 2027, Register button live; P3R site (checked 2026-12-10): marathon and half on Sunday, May 2",
+      "source": "Race Roster event page (checked 2026-12-12): Marathon Weekend May 1-2, 2027, Register link live; P3R races page (checked 2026-12-12) lists the weekend as May 1-2, 2027; P3R site (checked 2026-12-10): marathon and half on Sunday, May 2",
       "spotlight": {
         "eyebrow": "Featured race",
         "title": "DICK'S Sporting Goods Pittsburgh Marathon Weekend",
@@ -128,6 +128,18 @@
       "source": "RunSignUp race page (checked 2026-12-10): Sat Apr 24, 2027, 8:00 AM; $50 until Feb 28, 2027; 300-runner cap"
     },
     {
+      "name": "Coopers Rock 50K & Half Marathon Trail Run",
+      "date": "2027-04-24",
+      "city": "Coopers Rock State Forest, Bruceton Mills",
+      "state": "WV",
+      "distances": [
+        "13.5 Mi",
+        "50K"
+      ],
+      "url": "https://ultrasignup.com/register.aspx?did=145789",
+      "source": "UltraSignup event page (checked 2026-12-12): Sat Apr 24, 2027, 7:00 AM from the Overlook Area east of Morgantown; 50K and a 21 km half; 250-runner cap for both races; fees rise Feb 1, 2027; online sign-up closes Apr 16, 2027. A November note on the page said sign-up was paused until early December"
+    },
+    {
       "name": "Great Allegheny Ohiopyle Marathon Race Festival",
       "match": "Great Allegheny",
       "date": "2027-05-01",
@@ -193,7 +205,7 @@
         "70.5 Mi"
       ],
       "url": "https://ultrasignup.com/register.aspx?eid=55",
-      "source": "UltraSignup event page (checked 2026-12-11): Sat Jun 12, 2027; starts at Laurel Ridge State Park, Ohiopyle; 50K and relay entries open, 70.5 Mi solo showed only a few spots left in its current entry window; fees rise after Mar 31, 2027; registration closes Jun 10, 2027. Western States qualifying-race list (wser.org, checked 2026-12-09) includes Laurel Highlands 70.5M, June 2027, 22-hour limit"
+      "source": "UltraSignup event page (checked 2026-12-12): Sat Jun 12, 2027; starts at Laurel Ridge State Park, Ohiopyle; 50K and relay entries open, 70.5 Mi solo showed 11 spots left in its current entry window; fees rise after Mar 31, 2027; registration closes Jun 10, 2027. Western States qualifying-race list (wser.org, checked 2026-12-09) includes Laurel Highlands 70.5M, June 2027, 22-hour limit"
     },
     {
       "name": "Rachel Carson Trail Challenge (37, 19 & 7 miles)",
@@ -258,6 +270,18 @@
       ],
       "url": "https://www.rungreatrace.com",
       "source": "RunGreatRace.com (checked 2026-12-11): One GREAT Weekend September 25-26, 2027, the 50th Great Race; the 2027 Race Roster event lists the 5K and 10K but showed online registration closed at time of check"
+    },
+    {
+      "name": "America's Mile (road mile, North Shore)",
+      "date": null,
+      "url": "https://p3r.org/races/americas-mile",
+      "city": "North Shore, Pittsburgh",
+      "state": "PA",
+      "distances": [
+        "1 Mi"
+      ],
+      "note": "P3R's one-mile road race on the North Shore, run in several named heats. P3R lists the 2027 date as coming soon; the 2026 race, set for July 17, was canceled because of poor air quality.",
+      "source": "P3R race page (checked 2026-12-12): '2027 Date Coming Soon', no registration yet; VisitPITTSBURGH event page (checked 2026-12-12): 2026 race on July 17 canceled over air quality, course from P3R headquarters near Acrisure Stadium to West General Robinson Street"
     },
     {
       "name": "EQT Pittsburgh 10 Miler & 10K",
