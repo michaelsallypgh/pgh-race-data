@@ -12,7 +12,7 @@
         "26.2 Mi"
       ],
       "url": "https://raceroster.com/events/2027/125449/2027-dicks-sporting-goods-pittsburgh-marathon-weekend",
-      "source": "Race Roster event page (checked 2026-12-13): Marathon Weekend May 1-2, 2027, Register link present; P3R races page (checked 2026-12-13) lists the weekend as May 1-2, 2027; P3R site (checked 2026-12-10): marathon and half on Sunday, May 2",
+      "source": "Race Roster event page (checked 2026-12-14): Marathon Weekend May 1-2, 2027, Register link present; P3R races page (checked 2026-12-13) lists the weekend as May 1-2, 2027; P3R site (checked 2026-12-10): marathon and half on Sunday, May 2",
       "spotlight": {
         "eyebrow": "Featured race",
         "title": "DICK'S Sporting Goods Pittsburgh Marathon Weekend",
@@ -59,7 +59,7 @@
         "50K"
       ],
       "url": "https://runsignup.com/Race/PA/Pittsburgh/HellHathNoFlurry",
-      "source": "RunSignUp race page (checked 2026-12-13): Sat Jan 2, 2027, 6 AM-noon, Algonquin Grove; Register Now link live; free entry, $20 donation suggested for Urban Impact"
+      "source": "RunSignUp race page (checked 2026-12-14): Sat Jan 2, 2027, 6 AM-noon, Algonquin Grove; Sign Up link live; free entry, $20 donation suggested for Urban Impact"
     },
     {
       "name": "Frozen Goat Loop Event (North Park Trail Runners, up to 20 Mi)",
@@ -74,7 +74,7 @@
         "20 Mi"
       ],
       "url": "https://runsignup.com/Race/PA/AllisonPark/FrozenGoatNorthParkTrailRunners",
-      "source": "RunSignUp race page (checked 2026-12-10): Sat Feb 6, 2027; roughly 5-mile loops (1-4) or a 20+ mile nonstop route; sign-up live with limited spots left"
+      "source": "RunSignUp race page (checked 2026-12-14): Sat Feb 6, 2027, new location at Parish Hill Barn; roughly 5-mile loops (1-4) or a 20+ mile nonstop route; sign-up live and free, with 24 loop spots and 13 full Frozen Goat spots left"
     },
     {
       "name": "Northside Nemesis (15.8-mile trail run)",
@@ -86,7 +86,7 @@
         "15.8 Mi"
       ],
       "url": "https://runsignup.com/Race/PA/Pittsburgh/NorthsideNemesis",
-      "source": "RunSignUp race page (checked 2026-12-10): Sat Mar 6, 2027; sign-up live, registration ends Mar 6, 2027 9:00 AM; free entry"
+      "source": "RunSignUp race page (checked 2026-12-14): Sat Mar 6, 2027; sign-up live, registration ends Mar 6, 2027 9:00 AM; free entry"
     },
     {
       "name": "Pittsburgh Parade Day Dash (5K & 1-Mile Fun Run)",
@@ -113,7 +113,7 @@
         "50K"
       ],
       "url": "https://runsignup.com/Race/PA/Pittsburgh/LastTrailStandingRiseUpHero",
-      "source": "RunSignUp race page (checked 2026-12-10): Sun Apr 18, 2027, Algonquin Shelter; 50K, 25K, 8 Mi and 5K; registration open until Apr 18, 2027 7:15 AM"
+      "source": "RunSignUp race page (checked 2026-12-14): Sun Apr 18, 2027, Algonquin Shelter; 50K, 25K, 8 Mi and 5K; Sign Up live, registration open until Apr 18, 2027 7:15 AM"
     },
     {
       "name": "Tapped For Sap 25K+ Trail Race",
@@ -195,6 +195,18 @@
       "source": "RunSignUp race page (checked 2026-12-11): Sat May 29, 2027; half marathon run and walk 7:10 AM, 5K 7:40 AM, 1-mile fun run 8:00 AM; sign-up live; half and 5K prices rise after Jan 31, 2027"
     },
     {
+      "name": "Frick Park Trail Race Series, Race #1 (weeknight 5K & 10K)",
+      "date": "2027-06-02",
+      "city": "Frick Park (Reynolds Street start), Pittsburgh",
+      "state": "PA",
+      "distances": [
+        "5K",
+        "10K"
+      ],
+      "url": "https://www.movemint.cc/events/frick_park_race_1_2027_2027",
+      "source": "Movemint registration page (checked 2026-12-14): Frick Park Race #1 (2027), June 2, 2027 in Pittsburgh, opening night of a three-race series on the park's trails. The GoTrail listing (checked 2026-12-14) gives 5K and 10K courses starting on Reynolds Street across from the Frick museum lot, with races #2 and #3 on June 9 and June 16, 2027"
+    },
+    {
       "name": "Laurel Highlands Ultra (70.5 Mi & 50K) · 70.5 is a Western States qualifier",
       "match": "Laurel Highlands",
       "date": "2027-06-12",
@@ -218,7 +230,7 @@
         "37 Mi"
       ],
       "url": "https://www.rachelcarsontrails.org/challenge",
-      "source": "Rachel Carson Trails Conservancy challenge page (checked 2026-12-11): 30th Challenge on June 19, 2027; 37-mile route from Harrison Hills Park plus 19- and 7-mile options, all finishing at North Park; registration opens March 1, 2027"
+      "source": "Rachel Carson Trails Conservancy challenge page (checked 2026-12-14): 30th Challenge on Saturday, June 19, 2027; 37-mile route from Harrison Hills Park plus 19- and 7-mile options, all finishing at North Park; registration opens March 1, 2027"
     },
     {
       "name": "Hell Hath No Hurry (10K, 30K, 50K & 50 Mile trail)",
@@ -233,7 +245,7 @@
         "50 Mi"
       ],
       "url": "https://www.hellhathnohurry.org/",
-      "source": "Organizer site (checked 2026-12-11): June 26, 2027, Cayuga Shelter start/finish; 50-mile solo and relay, 50K, 30K, 10K. Registration runs on RunSignUp, which still shows the June 27, 2026 race; 2027 sign-up not yet posted"
+      "source": "Organizer site (checked 2026-12-14): June 26, 2027, Cayuga Shelter start/finish; 50-mile solo and relay, 50K, 30K, 10K. Registration runs on RunSignUp, which still shows the June 27, 2026 race (checked 2026-12-14); 2027 sign-up not yet posted"
     },
     {
       "name": "Steel City Human vs Horse (Half Marathon, 50K & 50 Mile)",
