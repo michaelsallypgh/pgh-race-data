@@ -12,7 +12,7 @@
         "26.2 Mi"
       ],
       "url": "https://raceroster.com/events/2027/125449/2027-dicks-sporting-goods-pittsburgh-marathon-weekend",
-      "source": "Race Roster event page (checked 2026-12-14): Marathon Weekend May 1-2, 2027, Register link present; P3R races page (checked 2026-12-13) lists the weekend as May 1-2, 2027; P3R site (checked 2026-12-10): marathon and half on Sunday, May 2",
+      "source": "Race Roster event page (checked 2026-12-15): Marathon Weekend May 1-2, 2027, Register link present; P3R races page (checked 2026-12-13) lists the weekend as May 1-2, 2027; P3R site (checked 2026-12-10): marathon and half on Sunday, May 2",
       "spotlight": {
         "eyebrow": "Featured race",
         "title": "DICK'S Sporting Goods Pittsburgh Marathon Weekend",
@@ -98,7 +98,7 @@
         "5K"
       ],
       "url": "https://p3r.org/races/pittsburgh-parade-day-dash",
-      "source": "P3R race page (checked 2026-12-13): March 13, 2027, run ahead of the St. Patrick's Day parade; 2027 registration not yet open (mailing list for launch); also on P3R's races list (checked 2026-12-13)"
+      "source": "P3R race page (checked 2026-12-15): March 13, 2027, the day before the St. Patrick's Day parade, finishing on Stanwix Street; 2027 registration not yet open (mailing list for launch); also on P3R's races list (checked 2026-12-13)"
     },
     {
       "name": "Rise Up Hero Trail Runs at Settlers Cabin Park",
@@ -125,7 +125,7 @@
         "25K"
       ],
       "url": "https://runsignup.com/Race/PA/BeaverFalls/TappedForSapKTrailRace",
-      "source": "RunSignUp race page (checked 2026-12-10): Sat Apr 24, 2027, 8:00 AM; $50 until Feb 28, 2027; 300-runner cap"
+      "source": "RunSignUp race page (checked 2026-12-15): Sat Apr 24, 2027, 8:00 AM from Brady's Run Park Lodge; sign-up live; $50 until Feb 28, 2027; 300-runner cap, no waitlist"
     },
     {
       "name": "Coopers Rock 50K & Half Marathon Trail Run",
@@ -137,7 +137,7 @@
         "50K"
       ],
       "url": "https://ultrasignup.com/register.aspx?did=145789",
-      "source": "UltraSignup event page (checked 2026-12-12): Sat Apr 24, 2027, 7:00 AM from the Overlook Area east of Morgantown; 50K and a 21 km half; 250-runner cap for both races; fees rise Feb 1, 2027; online sign-up closes Apr 16, 2027. A November note on the page said sign-up was paused until early December"
+      "source": "UltraSignup event page (checked 2026-12-15): Sat Apr 24, 2027, 7:00 AM from the Overlook Area east of Morgantown; 50K and a 21 km half; 250-runner cap for both races; fees rise Feb 1, 2027; online sign-up closes Apr 16, 2027. The page still carries a November notice that sign-up is paused until early December"
     },
     {
       "name": "Great Allegheny Ohiopyle Marathon Race Festival",
@@ -152,7 +152,7 @@
         "26.2 Mi"
       ],
       "url": "https://runsignup.com/Race/PA/Ohiopyle/GreatAlleghenyOhiopyleMarathonRaceFestival",
-      "source": "RunSignUp race page (checked 2026-12-10): Sat May 1, 2027; marathon and half 7:30 AM, 5K 7:45 AM, 10K 8:45 AM; sign-up live; marathon/half price rises after Feb 23, 2027"
+      "source": "RunSignUp race page (checked 2026-12-15): Sat May 1, 2027; marathon and half 7:30 AM, 5K 7:45 AM, 10K 8:45 AM; sign-up live; marathon/half price rises after Feb 23, 2027"
     },
     {
       "name": "Glacier Ridge Ultramarathon and Trail Race (50 Mi, 50K, 20 Mi)",
@@ -192,7 +192,7 @@
         "13.1 Mi"
       ],
       "url": "https://runsignup.com/Race/WV/Wheeling/OgdenNewspapersHalfMarathonClassic",
-      "source": "RunSignUp race page (checked 2026-12-11): Sat May 29, 2027; half marathon run and walk 7:10 AM, 5K 7:40 AM, 1-mile fun run 8:00 AM; sign-up live; half and 5K prices rise after Jan 31, 2027"
+      "source": "RunSignUp race page (checked 2026-12-15): Sat May 29, 2027; half marathon run and walk 7:10 AM, 5K 7:40 AM, 1-mile fun run 8:00 AM; sign-up live; half and 5K prices rise after Jan 31, 2027"
     },
     {
       "name": "Frick Park Trail Race Series, Race #1 (weeknight 5K & 10K)",
@@ -245,7 +245,7 @@
         "50 Mi"
       ],
       "url": "https://www.hellhathnohurry.org/",
-      "source": "Organizer site (checked 2026-12-14): June 26, 2027, Cayuga Shelter start/finish; 50-mile solo and relay, 50K, 30K, 10K. Registration runs on RunSignUp, which still shows the June 27, 2026 race (checked 2026-12-14); 2027 sign-up not yet posted"
+      "source": "Organizer site (checked 2026-12-15): June 26, 2027, Cayuga Shelter start/finish; 50-mile solo and relay, 50K, 30K, 10K, all ending at 8 PM. Registration runs on RunSignUp, which still shows the June 27, 2026 race (checked 2026-12-15); 2027 sign-up not yet posted"
     },
     {
       "name": "Steel City Human vs Horse (Half Marathon, 50K & 50 Mile)",
@@ -259,6 +259,19 @@
       ],
       "url": "https://ultrasignup.com/register.aspx?did=143461",
       "source": "UltraSignup event page (checked 2026-12-11): Sat Jul 31, 2027, Hillman State Park; runners share the course with AERC endurance riders; half marathon, 50K, 50 mile and 50-mile relay; registration opens Jan 1, 2027"
+    },
+    {
+      "name": "Hillman Ride and Fly Equathon (run-only 10K & half marathon, ride-and-run teams)",
+      "date": "2027-08-01",
+      "city": "Hillman State Park area, Burgettstown",
+      "state": "PA",
+      "distances": [
+        "10K",
+        "13.1 Mi"
+      ],
+      "url": "https://ultrasignup.com/register.aspx?did=143471",
+      "source": "UltraSignup event page (checked 2026-12-15): Sun Aug 1, 2027; ride-and-run courses (long 18 mi ride / 13 mi run, short and intro options) start at 8:00-8:30 AM, runner-only 10K and half marathon at 10:00 AM; registration opens Jan 1, 2027; Ride and Tie membership fee added at sign-up",
+      "note": "Held the morning after Steel City Human vs Horse at the same state park, so trail runners can pair the two. 2027 routes are still to be posted and are expected to resemble 2026's."
     },
     {
       "name": "Baker Trail UltraChallenge (50 Mi, Central section)",
@@ -281,7 +294,7 @@
         "10K"
       ],
       "url": "https://www.rungreatrace.com",
-      "source": "RunGreatRace.com (checked 2026-12-11): One GREAT Weekend September 25-26, 2027, the 50th Great Race; P3R races page (checked 2026-12-13) lists September 25-26, 2027; the 2027 Race Roster event lists the 5K and 10K but showed online registration closed at time of check"
+      "source": "RunGreatRace.com (checked 2026-12-15): One GREAT Weekend September 25-26, 2027, the 50th Great Race, Register button linked to the 2027 Race Roster event; that event (checked 2026-12-15) lists the 5K and 10K but shows online registration closed; P3R races page (checked 2026-12-13) lists September 25-26, 2027"
     },
     {
       "name": "America's Mile (road mile, North Shore)",
@@ -300,7 +313,7 @@
       "date": null,
       "url": "https://raceroster.com/events/2027/166502/2027-eqt-pittsburgh-10-miler-and-10k",
       "note": "Early November, starting at Station Square. The 2027 Race Roster page says the date will be announced in May 2027 (2026 race: Nov 8).",
-      "source": "Race Roster 2027 event page (checked 2026-12-11): 10 Miler and 10K from Station Square; date to be announced May 2027; online registration closed, reopening in June. P3R race page (checked 2026-12-13) links 'Register for 2027' to the same Race Roster event"
+      "source": "Race Roster 2027 event page (checked 2026-12-15): 10 Miler and 10K from Station Square; body text says the date will be announced in May 2027 (the page's summary tag mentions Nov 7, 2027, which the organizer has not confirmed); online registration closed, reopening in June. P3R race page (checked 2026-12-13) links 'Register for 2027' to the same Race Roster event"
     },
     {
       "name": "YMCA of Greater Pittsburgh Turkey Trot (5 Mi, 5K & Double Gobble)",
