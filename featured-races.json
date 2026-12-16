@@ -12,7 +12,7 @@
         "26.2 Mi"
       ],
       "url": "https://raceroster.com/events/2027/125449/2027-dicks-sporting-goods-pittsburgh-marathon-weekend",
-      "source": "Race Roster event page (checked 2026-12-15): Marathon Weekend May 1-2, 2027, Register link present; P3R races page (checked 2026-12-13) lists the weekend as May 1-2, 2027; P3R site (checked 2026-12-10): marathon and half on Sunday, May 2",
+      "source": "Race Roster event page (checked 2026-12-16): Weekend of Events May 1-2, 2027, Register button present; P3R races page (checked 2026-12-13) lists the weekend as May 1-2, 2027; P3R site (checked 2026-12-10): marathon and half on Sunday, May 2",
       "spotlight": {
         "eyebrow": "Featured race",
         "title": "DICK'S Sporting Goods Pittsburgh Marathon Weekend",
@@ -59,7 +59,7 @@
         "50K"
       ],
       "url": "https://runsignup.com/Race/PA/Pittsburgh/HellHathNoFlurry",
-      "source": "RunSignUp race page (checked 2026-12-14): Sat Jan 2, 2027, 6 AM-noon, Algonquin Grove; Sign Up link live; free entry, $20 donation suggested for Urban Impact"
+      "source": "RunSignUp race page (checked 2026-12-16): Sat Jan 2, 2027, 6 AM-noon, Algonquin Grove; Sign Up link live; free entry, $20 donation suggested for Urban Impact"
     },
     {
       "name": "Frozen Goat Loop Event (North Park Trail Runners, up to 20 Mi)",
@@ -98,7 +98,7 @@
         "5K"
       ],
       "url": "https://p3r.org/races/pittsburgh-parade-day-dash",
-      "source": "P3R race page (checked 2026-12-15): March 13, 2027, the day before the St. Patrick's Day parade, finishing on Stanwix Street; 2027 registration not yet open (mailing list for launch); also on P3R's races list (checked 2026-12-13)"
+      "source": "P3R race page (checked 2026-12-16): March 13, 2027, the day before the St. Patrick's Day parade, finishing on Stanwix Street; 2027 registration not yet open (mailing list for launch); also on P3R's races list (checked 2026-12-13)"
     },
     {
       "name": "Rise Up Hero Trail Runs at Settlers Cabin Park",
@@ -140,6 +140,20 @@
       "source": "UltraSignup event page (checked 2026-12-15): Sat Apr 24, 2027, 7:00 AM from the Overlook Area east of Morgantown; 50K and a 21 km half; 250-runner cap for both races; fees rise Feb 1, 2027; online sign-up closes Apr 16, 2027. The page still carries a November notice that sign-up is paused until early December"
     },
     {
+      "name": "On the Dam Trail: Quemahoning Relay Race (50K solo or 4-person relay, 30K, 10K)",
+      "date": "2027-04-24",
+      "city": "Camp Harmony, Hooversville",
+      "state": "PA",
+      "distances": [
+        "10K",
+        "30K",
+        "50K"
+      ],
+      "url": "https://ultrasignup.com/register.aspx?did=145697",
+      "source": "UltraSignup event page (checked 2026-12-16, page copy dated 2026-12-14): Sat Apr 24, 2027 from Camp Harmony, 1414 Plank Road, Hooversville; 50K solo and 4-person relay plus 30K at 8:00 AM, 10K at 9:00 AM; 10-hour cutoff; Register link present, online sign-up closes Apr 23, 2027; no refunds after Jan 1, 2027",
+      "note": "A Somerset County trail race of one or two laps around Quemahoning Reservoir and across its dam, with pine singletrack, rocky stretches and stream crossings; the 50K climbs roughly 3,100 ft. Proceeds send local kids to Camp Harmony and support the Johnstown Running Club. Hooversville is roughly 60 miles east-southeast of downtown Pittsburgh in a straight line."
+    },
+    {
       "name": "Great Allegheny Ohiopyle Marathon Race Festival",
       "match": "Great Allegheny",
       "date": "2027-05-01",
@@ -166,7 +180,7 @@
         "50 Mi"
       ],
       "url": "https://ultrasignup.com/register.aspx?did=147064",
-      "source": "UltraSignup event page (checked 2026-12-13): Sat May 8, 2027, McDanels Launch, Moraine State Park; 50 Mi, 50 Mi relay, 50K, 20 Mi; entry fees step up after Feb 14, 2027; registration closes May 6, 2027"
+      "source": "UltraSignup event page (checked 2026-12-16): Sat May 8, 2027, McDanels Launch, Moraine State Park; 50 Mi, 50 Mi relay, 50K, 20 Mi; entry fees step up after Feb 14, 2027; registration closes May 6, 2027"
     },
     {
       "name": "OUTLAST Pittsburgh (6-hour trail challenge)",
@@ -217,7 +231,7 @@
         "70.5 Mi"
       ],
       "url": "https://ultrasignup.com/register.aspx?eid=55",
-      "source": "UltraSignup event page (checked 2026-12-13): Sat Jun 12, 2027; starts at Laurel Ridge State Park, Ohiopyle; 50K and relay entries open, 70.5 Mi solo showed 9 spots left in its current entry window; fees rise after Mar 31, 2027; registration closes Jun 10, 2027. Western States qualifying-race list (wser.org, checked 2026-12-09) includes Laurel Highlands 70.5M, June 2027, 22-hour limit"
+      "source": "UltraSignup event page (checked 2026-12-16): Sat Jun 12, 2027; starts at Laurel Ridge State Park, Ohiopyle; 50K and relay entries open, 70.5 Mi solo down to 5 spots in its current entry window (9 on Dec 13); fees rise after Mar 31, 2027; registration closes Jun 10, 2027. Western States qualifying-race list (wser.org, checked 2026-12-09) includes Laurel Highlands 70.5M, June 2027, 22-hour limit"
     },
     {
       "name": "Rachel Carson Trail Challenge (37, 19 & 7 miles)",
@@ -258,7 +272,7 @@
         "50 Mi"
       ],
       "url": "https://ultrasignup.com/register.aspx?did=143461",
-      "source": "UltraSignup event page (checked 2026-12-11): Sat Jul 31, 2027, Hillman State Park; runners share the course with AERC endurance riders; half marathon, 50K, 50 mile and 50-mile relay; registration opens Jan 1, 2027"
+      "source": "UltraSignup event page (checked 2026-12-16, page copy dated 2026-12-10): Sat Jul 31, 2027, Hillman State Park; runners share the course with AERC endurance riders; half marathon, 50K, 50 mile and 50-mile relay; registration opens Jan 1, 2027; $25 late fee after July 11"
     },
     {
       "name": "Hillman Ride and Fly Equathon (run-only 10K & half marathon, ride-and-run teams)",
