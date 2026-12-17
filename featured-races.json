@@ -12,7 +12,7 @@
         "26.2 Mi"
       ],
       "url": "https://raceroster.com/events/2027/125449/2027-dicks-sporting-goods-pittsburgh-marathon-weekend",
-      "source": "Race Roster event page (checked 2026-12-16): Weekend of Events May 1-2, 2027, Register button present; P3R races page (checked 2026-12-13) lists the weekend as May 1-2, 2027; P3R site (checked 2026-12-10): marathon and half on Sunday, May 2",
+      "source": "Race Roster event page (checked 2026-12-17): Weekend of Events May 1-2, 2027, Register button present; P3R races page (checked 2026-12-17) lists the weekend as May 1-2, 2027; P3R site (checked 2026-12-10): marathon and half on Sunday, May 2",
       "spotlight": {
         "eyebrow": "Featured race",
         "title": "DICK'S Sporting Goods Pittsburgh Marathon Weekend",
@@ -113,7 +113,7 @@
         "50K"
       ],
       "url": "https://runsignup.com/Race/PA/Pittsburgh/LastTrailStandingRiseUpHero",
-      "source": "RunSignUp race page (checked 2026-12-14): Sun Apr 18, 2027, Algonquin Shelter; 50K, 25K, 8 Mi and 5K; Sign Up live, registration open until Apr 18, 2027 7:15 AM"
+      "source": "RunSignUp race page (checked 2026-12-17): Sun Apr 18, 2027, Algonquin Shelter; 50K 8:30 AM, 25K 8:45 AM, 8 Mi 9:00 AM, 5K 9:15 AM; Sign Up live, registration open until Apr 18, 2027 7:15 AM"
     },
     {
       "name": "Tapped For Sap 25K+ Trail Race",
@@ -137,7 +137,7 @@
         "50K"
       ],
       "url": "https://ultrasignup.com/register.aspx?did=145789",
-      "source": "UltraSignup event page (checked 2026-12-15): Sat Apr 24, 2027, 7:00 AM from the Overlook Area east of Morgantown; 50K and a 21 km half; 250-runner cap for both races; fees rise Feb 1, 2027; online sign-up closes Apr 16, 2027. The page still carries a November notice that sign-up is paused until early December"
+      "source": "UltraSignup event page (checked 2026-12-17): Sat Apr 24, 2027, 7:00 AM from the Overlook Area east of Morgantown; 50K and a 21 km half; 250-runner cap for both races; fees rise Feb 1, 2027; online sign-up closes Apr 16, 2027. The page still carries a November notice that sign-up is paused until early December"
     },
     {
       "name": "On the Dam Trail: Quemahoning Relay Race (50K solo or 4-person relay, 30K, 10K)",
@@ -231,7 +231,7 @@
         "70.5 Mi"
       ],
       "url": "https://ultrasignup.com/register.aspx?eid=55",
-      "source": "UltraSignup event page (checked 2026-12-16): Sat Jun 12, 2027; starts at Laurel Ridge State Park, Ohiopyle; 50K and relay entries open, 70.5 Mi solo down to 5 spots in its current entry window (9 on Dec 13); fees rise after Mar 31, 2027; registration closes Jun 10, 2027. Western States qualifying-race list (wser.org, checked 2026-12-09) includes Laurel Highlands 70.5M, June 2027, 22-hour limit"
+      "source": "UltraSignup event page (checked 2026-12-17): Sat Jun 12, 2027; starts at Laurel Ridge State Park, Ohiopyle; 50K and relay entries open, 70.5 Mi solo down to 5 spots in its current entry window (unchanged since Dec 16; 9 on Dec 13); fees rise after Mar 31, 2027; registration closes Jun 10, 2027. Western States qualifying-race list (wser.org, checked 2026-12-09) includes Laurel Highlands 70.5M, June 2027, 22-hour limit"
     },
     {
       "name": "Rachel Carson Trail Challenge (37, 19 & 7 miles)",
@@ -258,8 +258,9 @@
         "50K",
         "50 Mi"
       ],
-      "url": "https://www.hellhathnohurry.org/",
-      "source": "Organizer site (checked 2026-12-15): June 26, 2027, Cayuga Shelter start/finish; 50-mile solo and relay, 50K, 30K, 10K, all ending at 8 PM. Registration runs on RunSignUp, which still shows the June 27, 2026 race (checked 2026-12-15); 2027 sign-up not yet posted"
+      "url": "https://runsignup.com/Race/PA/Carnegie/HellHathNoHurryPA",
+      "source": "RunSignUp event page (checked 2026-12-17): Sat Jun 26, 2027; 50 Mi solo and relay 6:00 AM, 10K 8:00 AM, 50K 10:00 AM, 30K 2:00 PM; registration opens Dec 29, 2026 at opening prices that rise after Jan 3, 2027. Organizer site (checked 2026-12-17) confirms June 26, 2027 from Cayuga Shelter",
+      "note": "Every distance is laps of one 10K loop through Settlers Cabin Park, with staggered starts so all races finish together in the evening. 'Double Damnation' entries pair the morning 10K with the afternoon 30K or the 10K with the 50K."
     },
     {
       "name": "Steel City Human vs Horse (Half Marathon, 50K & 50 Mile)",
@@ -296,7 +297,7 @@
         "50 Mi"
       ],
       "url": "https://ultrasignup.com/register.aspx?did=144111",
-      "source": "UltraSignup event page (checked 2026-12-11): Sat Aug 28, 2027, 6:30 AM; 50-mile point-to-point on the Central section, solo or relay teams up to 5; 14-hour cutoff; registration opens Jan 8, 2027. Run by the Rachel Carson Trails Conservancy, whose own page still shows the 2026 race"
+      "source": "UltraSignup event page (checked 2026-12-17): Sat Aug 28, 2027, 6:30 AM; 50-mile point-to-point on the Central section, starting in Summerville and finishing at a farm near Smicksburg, solo or relay teams up to 5; 14-hour cutoff. Copies of the page disagree on when registration opens (Jan 1 or Jan 8, 2027). Run by the Rachel Carson Trails Conservancy, whose own page still shows the 2026 race"
     },
     {
       "name": "Richard S. Caliguiri City of Pittsburgh Great Race (10K & 5K)",
