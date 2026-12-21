@@ -1,27 +1,12 @@
 {
-  "weekend_start": "2026-12-18",
-  "written": "2026-12-14",
-  "intro": "Six races are on the calendar for December 19 and 20, all holiday-themed and mostly 5Ks, several with a shorter kids' run or walk alongside. Saturday has four, in Pittsburgh's South Hills, Zelienople, Uniontown and Shadyside, Ohio; Sunday adds a 5K on the Panhandle Trail in Oakdale and a late-afternoon 5K in Hermitage. Most suit first-timers, families and walkers more than runners chasing a long effort.",
+  "weekend_start": "2026-12-25",
+  "written": "2026-12-21",
+  "intro": "One race is on the calendar for Christmas weekend, December 25 to 27: a Sunday 5K at the Canfield Fair Grounds in Canfield, Ohio, about 55 miles northwest of downtown Pittsburgh. Nothing is listed for Friday or Saturday. Closer to home, The Christmas Eve 5k runs in Pittsburgh on Thursday, December 24, and New Year's weekend brings several races, including New Year's Day 5K and 6K events in Oakdale and McKeesport.",
   "picks": [
     {
-      "name": "Jolly Jog Fun Run/Walk",
-      "when": "Sat, 8:00 AM",
-      "note": "A 5K from Fleet Feet in the South Hills to Village Green Park, with a separate run for kids 10 and under and donations collected for the Greater Pittsburgh Food Bank."
-    },
-    {
-      "name": "Christmas On The Run",
-      "when": "Sat, 9:00 AM",
-      "note": "A 5K run/walk at Hutchinson Park in Uniontown, after a quarter-mile kids' run at 8:30 AM, raising money for youth sports access in Fayette County."
-    },
-    {
-      "name": "Ugly Sweater 5K & 1 Mile Fun Walk - Sweat Bar Fitness",
-      "when": "Sun, 11:00 AM",
-      "note": "A flat, timed out-and-back 5K on the Panhandle Trail from Helicon Brewing, plus an untimed 1-mile walk; the organizer expects it to sell out."
-    },
-    {
-      "name": "Chilly Cheeks Christmas 5K",
-      "when": "Sun, 4:45 PM",
-      "note": "A late-afternoon 5K through Buhl Park in Hermitage, open to walkers, with all proceeds going to PA Cystic Fibrosis, Inc."
+      "name": "New Year's Resolution Run 5k",
+      "when": "Sun, 12:00 PM",
+      "note": "A flat 5K of two loops at the Canfield Fair Grounds, formerly run as the Jingle Bell Run; online sign-up closes December 24 at 11:59 PM."
     }
   ],
   "weather": ""
