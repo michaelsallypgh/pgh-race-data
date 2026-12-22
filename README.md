@@ -18,5 +18,6 @@ The site downloads this file once a day, checks it, and rebuilds the calendar. A
 | `match` | no | Text that identifies the same race in the RunSignUp feed, to prevent duplicates |
 | `source` | yes | Where and when the date and link were verified |
 | `spotlight` | no | Featured block at the top of the calendar (used for the Pittsburgh Marathon) |
+| `facts` | no | Race-day facts taken from the registration page: `terrain`, `elevation_gain`, `start_time`, `field_size`, `cutoff`, `parking`. Each holds `value` (short text, or `null` if the page doesn't publish it), `source` (the page read) and `checked` (the date of the page copy, `YYYY-MM-DD`) |
 
 The Pittsburgh Marathon entry must always be present.
