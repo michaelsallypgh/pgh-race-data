@@ -91,37 +91,37 @@
         "50K"
       ],
       "url": "https://runsignup.com/Race/PA/Pittsburgh/HellHathNoFlurry",
-      "source": "RunSignUp race page (checked 2026-12-24): Sat Jan 2, 2027, 6 AM-noon, Algonquin Grove; Sign Up links live for every option; free entry, $20 donation suggested for Urban Impact",
+      "source": "RunSignUp race page (checked 2026-12-25): Sat Jan 2, 2027, 6 AM-noon, Algonquin Grove; Sign Up links live for every option; free entry, $20 donation suggested for Urban Impact",
       "facts": {
         "terrain": {
           "value": "Unmarked winter trails of Settlers Cabin Park on a loop of about 5 miles; no aid stations",
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-25"
         },
         "elevation_gain": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-25"
         },
         "start_time": {
           "value": "6:00 AM (50K goal and casual miles); 8:00 AM and flexible 9:00 AM options",
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-25"
         },
         "field_size": {
           "value": "Free entry; no cap published",
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-25"
         },
         "cutoff": {
           "value": "Event ends at noon",
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-25"
         },
         "parking": {
           "value": "Park at Algonquin Grove, where the event starts",
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-25"
         }
       }
     },
@@ -135,38 +135,38 @@
         "20 Mi"
       ],
       "url": "https://runsignup.com/Race/PA/AllisonPark/FrozenGoatNorthParkTrailRunners",
-      "source": "RunSignUp race page (checked 2026-12-24): Sat Feb 6, 2027 at Parish Hill Barn, North Park; the 5-mile loop option (1-4 loops) is full with a waitlist; the nonstop 20+ mile Full Frozen Goat is still open with 6 spots left; sign-up free. North Park Trail Runners site (checked 2026-12-21) lists the Feb 6, 2027 date",
+      "source": "RunSignUp race page (checked 2026-12-25): Sat Feb 6, 2027 at Parish Hill Barn, North Park; the 5-mile loop option (1-4 loops) is full with a waitlist; the nonstop 20+ mile Full Frozen Goat is still open with 6 spots left; sign-up free. North Park Trail Runners site (checked 2026-12-21) lists the Feb 6, 2027 date",
       "note": "The loop entries (one to four 5-mile laps) filled in December and now take waitlist sign-ups only; the full nonstop route of 20-plus miles still has open spots.",
       "facts": {
         "terrain": {
           "value": "Dirt trails with rocks and roots; mud or ice likely. Loop option is flagged and mapped (about 5 mi per loop); Full Frozen Goat is unmarked, self-supported and follows a lead runner",
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-25"
         },
         "elevation_gain": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-25"
         },
         "start_time": {
           "value": "Full Frozen Goat 7:15 AM; Goat Loops 8:00 AM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-25"
         },
         "field_size": {
           "value": "Goat Loops full (waitlist only); Full Frozen Goat 6 spots left",
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-25"
         },
         "cutoff": {
           "value": "Goat Loops: 6 hours for 1-4 loops; Full Frozen Goat: 13 min/mile pace or faster; everything closes at 2:00 PM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-25"
         },
         "parking": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-25"
         }
       }
     },
@@ -271,7 +271,7 @@
         "50K"
       ],
       "url": "https://runsignup.com/Race/PA/Pittsburgh/LastTrailStandingRiseUpHero",
-      "source": "RunSignUp race page (checked 2026-12-22): Sun Apr 18, 2027, Algonquin Shelter; 50K 8:30 AM, 25K 8:45 AM, 8 Mi 9:00 AM, 5K 9:15 AM; Sign Up links live for every distance, registration open until Apr 18, 2027 7:15 AM; the organizer notes the race usually sells out",
+      "source": "RunSignUp race page (checked 2026-12-22): Sun Apr 18, 2027, Algonquin Shelter; 50K 8:30 AM, 25K 8:45 AM, 8 Mi 9:00 AM, 5K 9:15 AM; Sign Up links live for every distance, registration open until Apr 18, 2027 7:15 AM; the organizer notes the race usually sells out; RunSignUp events page (checked 2026-12-25) shows the same Apr 18, 2027 start times, a 5:30 PM end for every distance and sign-up open until Apr 18, 2027 7:15 AM",
       "facts": {
         "terrain": {
           "value": null,
@@ -285,8 +285,8 @@
         },
         "start_time": {
           "value": "50K 8:30 AM; 25K 8:45 AM; 8 Mi 9:00 AM; 5K 9:15 AM",
-          "source": "RunSignUp race page",
-          "checked": "2026-12-22"
+          "source": "RunSignUp race events page",
+          "checked": "2026-12-25"
         },
         "field_size": {
           "value": "No cap published; organizer says the race usually sells out",
@@ -295,8 +295,8 @@
         },
         "cutoff": {
           "value": "All distances must finish by 5:30 PM",
-          "source": "RunSignUp race page",
-          "checked": "2026-12-22"
+          "source": "RunSignUp race events page",
+          "checked": "2026-12-25"
         },
         "parking": {
           "value": null,
@@ -315,37 +315,37 @@
         "25K"
       ],
       "url": "https://runsignup.com/Race/PA/BeaverFalls/TappedForSapKTrailRace",
-      "source": "RunSignUp race page (checked 2026-12-19): Sat Apr 24, 2027, 8:00 AM from Brady's Run Park Lodge; sign-up live; $50 until Feb 28, 2027; 300-runner cap, no waitlist",
+      "source": "RunSignUp race page (checked 2026-12-25): Sat Apr 24, 2027, 8:00 AM from Brady's Run Park Lodge; sign-up live; $50 until Feb 28, 2027; 300-runner cap, no waitlist",
       "facts": {
         "terrain": {
           "value": "About 16-mile loop, roughly 75% trail and 25% paved; runnable with rooty and rocky sections",
           "source": "RunSignUp race page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "elevation_gain": {
           "value": "About 2,300 ft of ascent",
           "source": "RunSignUp race page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "start_time": {
           "value": "8:00 AM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "field_size": {
           "value": "300 entries total; no waitlist",
           "source": "RunSignUp race page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "cutoff": {
           "value": "8 hours (finish by 4:00 PM); hikers must reach the mile 7.5 aid station by noon",
           "source": "RunSignUp race page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "parking": {
           "value": "Grass field between Brady's Run Lodge and Shelter 7, with volunteers directing cars",
           "source": "RunSignUp race page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         }
       }
     },
@@ -359,37 +359,37 @@
         "50K"
       ],
       "url": "https://ultrasignup.com/register.aspx?did=145789",
-      "source": "UltraSignup event page (checked 2026-12-22): Sat Apr 24, 2027, 7:00 AM from the Overlook Area east of Morgantown; 50K and a 21 km half; 250-runner cap for both races; fees rise Feb 1, 2027; online sign-up closes Apr 16, 2027. The page shows a Register link but still carries a November notice that sign-up is paused until early December; another copy of the listing gives Dec 8, 2026 as the opening date",
+      "source": "UltraSignup event page (checked 2026-12-25): Sat Apr 24, 2027, 7:00 AM from the Overlook Area east of Morgantown; 50K and a 21 km half; 250-runner cap for both races; fees rise Feb 1, 2027; online sign-up closes Apr 16, 2027. The page shows a Register link but still carries a November notice that sign-up is paused until early December; another copy of the listing gives Dec 8, 2026 as the opening date",
       "facts": {
         "terrain": {
           "value": "Rocky, technical forest trails; some smooth dirt paths, others with loose rock and roots; no repeated loops",
           "source": "UltraSignup event page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "elevation_gain": {
           "value": "50K about 5,000 ft; half (21 km) about 2,000 ft",
           "source": "UltraSignup event page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "start_time": {
           "value": "7:00 AM for both races (briefing 6:40 AM)",
           "source": "UltraSignup event page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "field_size": {
           "value": "250 entries for both races combined",
           "source": "UltraSignup event page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "cutoff": {
           "value": "50K: 9 hr 30 min (finish by 4:30 PM) with aid-station cutoffs; half: 5 hours (finish by noon)",
           "source": "UltraSignup event page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "parking": {
           "value": "Large gravel lot at the Overlook Area; no parking at the McCollum Campground aid station",
           "source": "UltraSignup event page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         }
       }
     },
@@ -588,37 +588,37 @@
         "13.1 Mi"
       ],
       "url": "https://runsignup.com/Race/WV/Wheeling/OgdenNewspapersHalfMarathonClassic",
-      "source": "RunSignUp race page (checked 2026-12-15): Sat May 29, 2027; half marathon run and walk 7:10 AM, 5K 7:40 AM, 1-mile fun run 8:00 AM; sign-up live; half and 5K prices rise after Jan 31, 2027",
+      "source": "RunSignUp race page (checked 2026-12-25): Sat May 29, 2027; half marathon run and walk 7:10 AM, 5K 7:40 AM, 1-mile fun run 8:00 AM; sign-up live; half and 5K prices rise after Jan 31, 2027",
       "facts": {
         "terrain": {
           "value": "Half marathon course known for its elevation changes",
           "source": "RunSignUp race page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "elevation_gain": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "start_time": {
           "value": "Half run 7:10 AM; half walk 7:12 AM; 5K run 7:40 AM; 5K walk 7:50 AM; 1-mile fun run 8:00 AM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "field_size": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "cutoff": {
           "value": "Half marathon course closes 11:15 AM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "parking": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         }
       }
     },
@@ -637,32 +637,32 @@
         "terrain": {
           "value": null,
           "source": "Movemint registration page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "elevation_gain": {
           "value": null,
           "source": "Movemint registration page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "start_time": {
           "value": null,
           "source": "Movemint registration page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "field_size": {
           "value": null,
           "source": "Movemint registration page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "cutoff": {
           "value": null,
           "source": "Movemint registration page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "parking": {
           "value": null,
           "source": "Movemint registration page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         }
       }
     },
@@ -677,38 +677,38 @@
         "70.5 Mi"
       ],
       "url": "https://ultrasignup.com/register.aspx?eid=55",
-      "source": "UltraSignup event page (checked 2026-12-22): Sat Jun 12, 2027; starts at Laurel Ridge State Park, Ohiopyle; 70.5 Mi solo marked 'Sold out!' after its three entry windows; 50K, 50K relay and 70.5 relay still open; fees rise after Mar 31, 2027; registration closes Jun 10, 2027. Western States qualifying-race list (wser.org, checked 2026-12-09) includes Laurel Highlands 70.5M, June 2027, 22-hour limit",
-      "note": "The 70.5-mile solo race is sold out for 2027. The 50K (Ohiopyle to near Route 31) and both relays were still taking entries on Dec 22.",
+      "source": "UltraSignup event page (checked 2026-12-25): Sat Jun 12, 2027; starts at Laurel Ridge State Park, Ohiopyle; 70.5 Mi solo marked sold out after its three entry windows, free waitlist open; 50K, 50K relay and 70.5 relay still open; fees rise after Mar 31, 2027; registration closes Jun 10, 2027. Western States qualifying-race list (wser.org, checked 2026-12-09) includes Laurel Highlands 70.5M, June 2027, 22-hour limit",
+      "note": "The 70.5-mile solo race is sold out for 2027; UltraSignup now offers a free waitlist. The 50K (Ohiopyle to near Route 31) and both relays were still taking entries on Dec 25.",
       "facts": {
         "terrain": {
           "value": "Point-to-point on the Laurel Highlands Hiking Trail; the 70.5 runs its full length to Route 56 in Seward",
           "source": "UltraSignup event page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "elevation_gain": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "start_time": {
           "value": "70.5 Mi solo and relay 5:30 AM; 50K solo and relay 7:30 AM",
           "source": "UltraSignup event page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "field_size": {
-          "value": "70.5 Mi: 210 spots (sold out); 50K: 250 spots; 15 team spots in each relay",
+          "value": "70.5 Mi: 210 spots, sold out (free waitlist open); 50K: 250 spots; 15 team spots in each relay",
           "source": "UltraSignup event page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "cutoff": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         },
         "parking": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-22"
+          "checked": "2026-12-25"
         }
       }
     },
