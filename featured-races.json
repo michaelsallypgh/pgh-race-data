@@ -126,6 +126,31 @@
       }
     },
     {
+      "name": "Pittsburgh Marathon Kickoff Training Run (free)",
+      "match": "Kickoff Training Run",
+      "date": "2027-01-09",
+      "city": "15th Street Plaza, Strip District, Pittsburgh",
+      "state": "PA",
+      "distances": [
+        "5K",
+        "10K"
+      ],
+      "url": "https://raceroster.com/events/2027/167179/dicks-sporting-goods-pittsburgh-marathon-weekend-kickoff-training-run",
+      "source": "Race Roster event page (checked 2026-12-26): Sat Jan 9, 2027, 8 AM, 1501 Waterfront Place; described as free; Register link present",
+      "facts": {
+        "terrain": {
+          "value": "Untimed training run with pace groups, including walkers; routes of about 5K and 10K",
+          "source": "Race Roster event page",
+          "checked": "2026-12-26"
+        },
+        "start_time": {
+          "value": "8:00 AM",
+          "source": "Race Roster event page",
+          "checked": "2026-12-26"
+        }
+      }
+    },
+    {
       "name": "Frozen Goat Loop Event (North Park Trail Runners, 20+ Mi nonstop)",
       "match": "Frozen Goat",
       "date": "2027-02-06",
