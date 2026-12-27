@@ -12,7 +12,7 @@
         "26.2 Mi"
       ],
       "url": "https://raceroster.com/events/2027/125449/2027-dicks-sporting-goods-pittsburgh-marathon-weekend",
-      "source": "Race Roster event page (checked 2026-12-26): Weekend of Events May 1-2, 2027, Register button present; P3R races page (checked 2026-12-21) lists the weekend as May 1-2, 2027; P3R site (checked 2026-12-10): marathon and half on Sunday, May 2",
+      "source": "Race Roster event page (checked 2026-12-27): Weekend of Events May 1-2, 2027, Register button present; Pittsburgh Marathon site marathon page (checked 2026-12-27): marathon Sunday, May 2, 2027 at 7:00 AM, registration open with a link to the same Race Roster event; P3R races page (checked 2026-12-21) lists the weekend as May 1-2, 2027",
       "spotlight": {
         "eyebrow": "Featured race",
         "title": "DICK'S Sporting Goods Pittsburgh Marathon Weekend",
@@ -50,33 +50,33 @@
       "facts": {
         "terrain": {
           "value": null,
-          "source": "P3R marathon page",
-          "checked": "2026-12-22"
+          "source": "Pittsburgh Marathon site, marathon page",
+          "checked": "2026-12-27"
         },
         "elevation_gain": {
           "value": null,
-          "source": "P3R marathon page",
-          "checked": "2026-12-22"
+          "source": "Pittsburgh Marathon site, marathon page",
+          "checked": "2026-12-27"
         },
         "start_time": {
-          "value": null,
-          "source": "P3R marathon page",
-          "checked": "2026-12-22"
+          "value": "7:00 AM on Liberty Avenue near 10th Street; finish on the Boulevard of the Allies by Point State Park",
+          "source": "Pittsburgh Marathon site, marathon page",
+          "checked": "2026-12-27"
         },
         "field_size": {
-          "value": "P3R expects more than 50,000 participants across the weekend",
-          "source": "P3R marathon page",
-          "checked": "2026-12-22"
+          "value": null,
+          "source": "Pittsburgh Marathon site, marathon page",
+          "checked": "2026-12-27"
         },
         "cutoff": {
-          "value": null,
-          "source": "P3R marathon page",
-          "checked": "2026-12-22"
+          "value": "Average pace of 16:00 per mile; runners who fall behind may be asked onto a sweep vehicle",
+          "source": "Pittsburgh Marathon site, marathon page",
+          "checked": "2026-12-27"
         },
         "parking": {
-          "value": null,
-          "source": "P3R marathon page",
-          "checked": "2026-12-22"
+          "value": "Downtown garages; P3R suggests the ParkPGH app for live space counts",
+          "source": "Pittsburgh Marathon site, marathon page",
+          "checked": "2026-12-27"
         }
       }
     },
@@ -91,37 +91,37 @@
         "50K"
       ],
       "url": "https://runsignup.com/Race/PA/Pittsburgh/HellHathNoFlurry",
-      "source": "RunSignUp race page (checked 2026-12-26): Sat Jan 2, 2027, 6 AM-noon, Algonquin Grove; Sign Up links live for every option; free entry, $20 donation suggested for Urban Impact",
+      "source": "RunSignUp race page (checked 2026-12-27): Sat Jan 2, 2027, 6 AM-noon, Algonquin Grove; Sign Up links live for every option; free entry, $20 donation suggested for Urban Impact",
       "facts": {
         "terrain": {
           "value": "Unmarked winter trails of Settlers Cabin Park on a loop of about 5 miles; no aid stations",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-27"
         },
         "elevation_gain": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-27"
         },
         "start_time": {
           "value": "6:00 AM (50K goal and casual miles); 8:00 AM and flexible 9:00 AM options",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-27"
         },
         "field_size": {
           "value": "Free entry; no cap published",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-27"
         },
         "cutoff": {
           "value": "Event ends at noon",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-27"
         },
         "parking": {
           "value": "Park at Algonquin Grove, where the event starts",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-27"
         }
       }
     },
@@ -136,17 +136,37 @@
         "10K"
       ],
       "url": "https://raceroster.com/events/2027/167179/dicks-sporting-goods-pittsburgh-marathon-weekend-kickoff-training-run",
-      "source": "Race Roster event page (checked 2026-12-26): Sat Jan 9, 2027, 8 AM, 1501 Waterfront Place; described as free; Register link present",
+      "source": "Race Roster event page (page copy dated 2026-12-26): Sat Jan 9, 2027, 8 AM, 1501 Waterfront Place; free; Register link present. Pittsburgh Marathon site Kickoff Training Run page (checked 2026-12-27): same date, time and place, 5K or 10K with pace groups, 'Register for free' link to the Race Roster event",
       "facts": {
         "terrain": {
-          "value": "Untimed training run with pace groups, including walkers; routes of about 5K and 10K",
-          "source": "Race Roster event page",
-          "checked": "2026-12-26"
+          "value": "Downtown routes of about 5K and 10K led by pace groups, walking groups included",
+          "source": "P3R Kickoff Training Run page",
+          "checked": "2026-12-27"
+        },
+        "elevation_gain": {
+          "value": null,
+          "source": "P3R Kickoff Training Run page",
+          "checked": "2026-12-27"
         },
         "start_time": {
           "value": "8:00 AM",
-          "source": "Race Roster event page",
-          "checked": "2026-12-26"
+          "source": "P3R Kickoff Training Run page",
+          "checked": "2026-12-27"
+        },
+        "field_size": {
+          "value": "Free entry; no cap published",
+          "source": "P3R Kickoff Training Run page",
+          "checked": "2026-12-27"
+        },
+        "cutoff": {
+          "value": null,
+          "source": "P3R Kickoff Training Run page",
+          "checked": "2026-12-27"
+        },
+        "parking": {
+          "value": null,
+          "source": "P3R Kickoff Training Run page",
+          "checked": "2026-12-27"
         }
       }
     },
@@ -160,38 +180,38 @@
         "20 Mi"
       ],
       "url": "https://runsignup.com/Race/PA/AllisonPark/FrozenGoatNorthParkTrailRunners",
-      "source": "RunSignUp race page (checked 2026-12-26): Sat Feb 6, 2027 at Parish Hill Barn, North Park; the 5-mile loop option (1-4 loops) is full with a waitlist; the nonstop 20+ mile Full Frozen Goat is still open with 6 spots left; sign-up free. North Park Trail Runners site (checked 2026-12-21) lists the Feb 6, 2027 date",
+      "source": "RunSignUp race page (checked 2026-12-27): Sat Feb 6, 2027 at Parish Hill Barn, North Park; the 5-mile loop option (1-4 loops) is full with a waitlist; the nonstop 20+ mile Full Frozen Goat is still open with 6 spots left; sign-up free. North Park Trail Runners site (checked 2026-12-21) lists the Feb 6, 2027 date",
       "note": "The loop entries (one to four 5-mile laps) filled in December and now take waitlist sign-ups only; the full nonstop route of 20-plus miles still has open spots.",
       "facts": {
         "terrain": {
           "value": "Dirt trails with rocks and roots; mud or ice likely. Loop option is flagged and mapped (about 5 mi per loop); Full Frozen Goat is unmarked, self-supported and follows a lead runner",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-27"
         },
         "elevation_gain": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-27"
         },
         "start_time": {
           "value": "Full Frozen Goat 7:15 AM; Goat Loops 8:00 AM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-27"
         },
         "field_size": {
           "value": "Goat Loops full (waitlist only); Full Frozen Goat 6 spots left",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-27"
         },
         "cutoff": {
           "value": "Goat Loops: 6 hours for 1-4 loops; Full Frozen Goat: 13 min/mile pace or faster; everything closes at 2:00 PM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-27"
         },
         "parking": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-27"
         }
       }
     },
@@ -205,37 +225,37 @@
         "15.8 Mi"
       ],
       "url": "https://runsignup.com/Race/PA/Pittsburgh/NorthsideNemesis",
-      "source": "RunSignUp race page (checked 2026-12-24): Sat Mar 6, 2027, 8:00 AM from Millvale Riverfront Park, 70 Riverfront Drive; Sign Up link present, registration ends Mar 6, 2027 9:00 AM; free entry, donations welcome",
+      "source": "RunSignUp race page (checked 2026-12-27): Sat Mar 6, 2027, 8:00 AM from Millvale Riverfront Park, 70 Riverfront Drive; Sign Up link present, registration ends Mar 6, 2027 9:00 AM; free entry, donations welcome",
       "facts": {
         "terrain": {
           "value": "15.8-mile city route that climbs 42 sets of public steps",
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-27"
         },
         "elevation_gain": {
           "value": "About 3,600 ft",
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-27"
         },
         "start_time": {
           "value": "8:00 AM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-27"
         },
         "field_size": {
           "value": "Free entry; no cap published",
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-27"
         },
         "cutoff": {
           "value": "No cutoff listed; the event window closes at 2:00 PM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-27"
         },
         "parking": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-24"
+          "checked": "2026-12-27"
         }
       }
     },
@@ -793,38 +813,38 @@
         "50K"
       ],
       "url": "https://ultrasignup.com/register.aspx?did=146607",
-      "source": "UltraSignup event page (checked 2026-12-23): 12th annual challenge on Sat Jun 19, 2027; 32-mile 'Full Challenge' from Saylor Park, Blairsville at 7:00 AM, 16-mile half from the Wehrum Trailhead at 8:00 AM, 7.5-mile option from Nanty Glo at 8:45 AM, all finishing at the Young People's Community Center in Ebensburg; the page now reads 'Registration coming soon' with no Register link (a link was present on Dec 18); price tiers start Dec 16, 2026; online sign-up closes Jun 2, 2027; no race-day entry, no refunds or bib transfers; hosted by the Cambria County Conservation & Recreation Authority",
-      "note": "A point-to-point run or hike along the full length of the Ghost Town Trail, a crushed-limestone rail trail through old coal-patch towns in Indiana and Cambria counties. The organizer labels the 32-mile route a 50K and the 16-mile route a 25K; shuttles take entrants from the Ebensburg finish to each start. It is billed as a timed challenge rather than a race, so walkers and first-time ultra runners are welcome, and entrants 17 and under go free. The Blairsville start is roughly 40 miles east of downtown Pittsburgh. On Dec 23 the UltraSignup page showed registration as coming soon, so check back before planning on an entry.",
+      "source": "UltraSignup event page (checked 2026-12-27): 12th annual challenge on Sat Jun 19, 2027; 32-mile 'Full Challenge' from Saylor Park, Blairsville at 7:00 AM, 16-mile half from the Wehrum Trailhead at 8:00 AM, 7.5-mile option from Nanty Glo at 8:45 AM, all finishing at the Young People's Community Center in Ebensburg; Register link now live with prices shown (it read 'Registration coming soon' on Dec 23); online sign-up closes Jun 2, 2027; no race-day entry or bib transfers; hosted by the Cambria County Conservation & Recreation Authority",
+      "note": "A point-to-point run or hike along the full length of the Ghost Town Trail, a crushed-limestone rail trail through old coal-patch towns in Indiana and Cambria counties. The organizer labels the 32-mile route a 50K and the 16-mile route a 25K; shuttles take entrants from the Ebensburg finish to each start. It is billed as a timed challenge rather than a race, so walkers and first-time ultra runners are welcome, and entrants 17 and under go free. The Blairsville start is roughly 40 miles east of downtown Pittsburgh. Online registration reopened on UltraSignup by Dec 27 and runs until June 2; there is no race-day sign-up.",
       "facts": {
         "terrain": {
           "value": "Point-to-point along the full Ghost Town Trail",
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         },
         "elevation_gain": {
           "value": "About 1,000 ft over the 32-mile route",
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         },
         "start_time": {
           "value": "32-mile 7:00 AM (Saylor Park, Blairsville); 16-mile 8:00 AM (Wehrum); 7.5-mile 8:45 AM (Nanty Glo)",
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         },
         "field_size": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         },
         "cutoff": {
           "value": "32-mile: aid-station cutoffs from mile 13 (last at mile 29, 7:14 PM), set so runners reach the finish by about 8:30 PM",
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         },
         "parking": {
           "value": "Pre-registered entrants ride buses from the Ebensburg finish area (424 Prave St) to their starts; anyone driving to a start must tell the organizer by June 6, 2027",
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         }
       }
     },
@@ -887,37 +907,37 @@
         "50 Mi"
       ],
       "url": "https://ultrasignup.com/register.aspx?did=143461",
-      "source": "UltraSignup event page (re-read 2026-12-24; page copy dated 2026-12-23): Sat Jul 31, 2027, Hillman State Park; runners share the course with AERC endurance riders; half marathon, 50K, 50 mile and 50-mile relay; registration opens Jan 1, 2027; $25 late fee after July 11",
+      "source": "UltraSignup event page (checked 2026-12-27): Sat Jul 31, 2027, Hillman State Park; runners share the course with AERC endurance riders; half marathon, 50K, 50 mile and 50-mile relay; registration opens Jan 1, 2027; $25 late fee after July 11",
       "facts": {
         "terrain": {
           "value": "Singletrack, gravel road and grassy meadow, shared with horses; 2027 routes to be posted",
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         },
         "elevation_gain": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         },
         "start_time": {
           "value": "50 Mi and relay 6:30 AM; 50K 7:30 AM; half marathon 11:00 AM",
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         },
         "field_size": {
           "value": "Relay limited to 10 teams; no cap published for individual races",
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         },
         "cutoff": {
           "value": "Runners: 50 Mi 14 hours, 50K 13 hours, half 8 hours; everyone off course by 8:30 PM",
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         },
         "parking": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         }
       }
     },
@@ -931,38 +951,38 @@
         "13.1 Mi"
       ],
       "url": "https://ultrasignup.com/register.aspx?did=143471",
-      "source": "UltraSignup event page (checked 2026-12-23): Sun Aug 1, 2027; ride-and-run courses (long 18 mi ride / 13 mi run, short and intro options) start at 8:00-8:30 AM, runner-only 10K and half marathon at 10:00 AM; registration opens Jan 1, 2027; Ride and Tie membership fee added at sign-up",
+      "source": "UltraSignup event page (checked 2026-12-27): Sun Aug 1, 2027; ride-and-run courses (long 18 mi ride / 13 mi run, short and intro options) start at 8:00-8:30 AM, runner-only 10K and half marathon at 10:00 AM; registration opens Jan 1, 2027; Ride and Tie membership fee added at sign-up",
       "note": "Held the morning after Steel City Human vs Horse at the same state park, so trail runners can pair the two. 2027 routes are still to be posted and are expected to resemble 2026's.",
       "facts": {
         "terrain": {
           "value": "2027 routes to be posted",
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         },
         "elevation_gain": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         },
         "start_time": {
           "value": "Ride-and-run teams 8:00-8:30 AM; runner-only 10K and half marathon 10:00 AM",
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         },
         "field_size": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         },
         "cutoff": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         },
         "parking": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-23"
+          "checked": "2026-12-27"
         }
       }
     },
