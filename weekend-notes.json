@@ -1,13 +1,23 @@
 {
-  "weekend_start": "2026-12-25",
-  "written": "2026-12-21",
-  "intro": "One race is on the calendar for Christmas weekend, December 25 to 27: a Sunday 5K at the Canfield Fair Grounds in Canfield, Ohio, about 55 miles northwest of downtown Pittsburgh. Nothing is listed for Friday or Saturday. Closer to home, The Christmas Eve 5k runs in Pittsburgh on Thursday, December 24, and New Year's weekend brings several races, including New Year's Day 5K and 6K events in Oakdale and McKeesport.",
+  "weekend_start": "2027-01-01",
+  "written": "2026-12-28",
+  "intro": "Three races are on for New Year's weekend, January 1 to 3, and two of them fall on New Year's Day itself. Distances run from a 1-mile walk and a 5K on the Panhandle Trail in Oakdale to a 6K on the Yough River Trail in McKeesport and a Saturday event at Settlers Cabin Park where runners can cover anything from one 5-mile trail loop to 50K. Nothing is listed for Sunday.",
   "picks": [
     {
-      "name": "New Year's Resolution Run 5k",
-      "when": "Sun, 12:00 PM",
-      "note": "A flat 5K of two loops at the Canfield Fair Grounds, formerly run as the Jingle Bell Run; online sign-up closes December 24 at 11:59 PM."
+      "name": "New Year's Resolution Run 5K and 1 Mile Family Fun Walk.",
+      "when": "Fri, 11:00 AM",
+      "note": "A flat out-and-back 5K on the crushed-limestone Panhandle Trail, plus a 1-mile family walk; it is based at Helicon Brewing this year and online sign-up closes December 31."
+    },
+    {
+      "name": "January First 6k",
+      "when": "Fri, 1:00 PM",
+      "note": "A free, hand-scored 6K on the Yough River Trail with no water stop and no race-day sign-up; 39 spots remained when checked on Monday."
+    },
+    {
+      "name": "Hell Hath No Flurry",
+      "when": "Sat, 6:00 AM",
+      "note": "Free, self-supported loops of about 5 miles on unmarked winter trails, from one loop up to 50K before noon, with a suggested donation to Urban Impact."
     }
   ],
-  "weather": ""
+  "weather": "The National Weather Service forecast for downtown Pittsburgh has Saturday starting near freezing with a 20 percent chance of rain and snow before 7 AM, then partly sunny with a high near 44, and Sunday starting around 29 degrees and turning mostly sunny with a high near 47."
 }
