@@ -81,6 +81,50 @@
       }
     },
     {
+      "name": "UPMC Health Plan | UPMC Sports Medicine Pittsburgh 5K (Marathon Weekend)",
+      "match": "Pittsburgh 5K",
+      "date": "2027-05-01",
+      "city": "North Shore to Downtown, Pittsburgh",
+      "state": "PA",
+      "distances": [
+        "5K"
+      ],
+      "url": "https://raceroster.com/events/2027/125449/2027-dicks-sporting-goods-pittsburgh-marathon-weekend",
+      "source": "Pittsburgh Marathon site 5K page (checked 2026-12-29): Saturday, May 1, 2027 at 7:30 AM, registration stated as open with a link to this Race Roster event",
+      "facts": {
+        "terrain": {
+          "value": null,
+          "source": "Pittsburgh Marathon site, 5K page",
+          "checked": "2026-12-29"
+        },
+        "elevation_gain": {
+          "value": null,
+          "source": "Pittsburgh Marathon site, 5K page",
+          "checked": "2026-12-29"
+        },
+        "start_time": {
+          "value": "7:30 AM on West General Robinson Street next to PNC Park; finish on the Boulevard of the Allies near Point State Park",
+          "source": "Pittsburgh Marathon site, 5K page",
+          "checked": "2026-12-29"
+        },
+        "field_size": {
+          "value": null,
+          "source": "Pittsburgh Marathon site, 5K page",
+          "checked": "2026-12-29"
+        },
+        "cutoff": {
+          "value": "16:00 per mile; finish by 8:30 AM",
+          "source": "Pittsburgh Marathon site, 5K page",
+          "checked": "2026-12-29"
+        },
+        "parking": {
+          "value": "Several garages nearby; the organizer suggests the ParkPGH app for live space counts",
+          "source": "Pittsburgh Marathon site, 5K page",
+          "checked": "2026-12-29"
+        }
+      }
+    },
+    {
       "name": "Hell Hath No Flurry (5-mile trail loops, up to 50K)",
       "match": "Hell Hath No Flurry",
       "date": "2027-01-02",
