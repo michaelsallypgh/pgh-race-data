@@ -12,7 +12,7 @@
         "26.2 Mi"
       ],
       "url": "https://raceroster.com/events/2027/125449/2027-dicks-sporting-goods-pittsburgh-marathon-weekend",
-      "source": "Race Roster event page (checked 2026-12-28): Weekend of Events May 1-2, 2027, Register button present; Pittsburgh Marathon site marathon page (checked 2026-12-27): marathon Sunday, May 2, 2027 at 7:00 AM, registration open with a link to the same Race Roster event; P3R races page (checked 2026-12-21) lists the weekend as May 1-2, 2027",
+      "source": "Race Roster event page (checked 2026-12-29): Weekend of Events May 1-2, 2027, Register button present; Pittsburgh Marathon site marathon page (checked 2026-12-30): marathon Sunday, May 2, 2027 at 7:00 AM, registration stated as open with a link to the same Race Roster event; P3R races page (checked 2026-12-21) lists the weekend as May 1-2, 2027",
       "spotlight": {
         "eyebrow": "Featured race",
         "title": "DICK'S Sporting Goods Pittsburgh Marathon Weekend",
@@ -51,32 +51,32 @@
         "terrain": {
           "value": null,
           "source": "Pittsburgh Marathon site, marathon page",
-          "checked": "2026-12-27"
+          "checked": "2026-12-30"
         },
         "elevation_gain": {
           "value": null,
           "source": "Pittsburgh Marathon site, marathon page",
-          "checked": "2026-12-27"
+          "checked": "2026-12-30"
         },
         "start_time": {
           "value": "7:00 AM on Liberty Avenue near 10th Street; finish on the Boulevard of the Allies by Point State Park",
           "source": "Pittsburgh Marathon site, marathon page",
-          "checked": "2026-12-27"
+          "checked": "2026-12-30"
         },
         "field_size": {
           "value": null,
           "source": "Pittsburgh Marathon site, marathon page",
-          "checked": "2026-12-27"
+          "checked": "2026-12-30"
         },
         "cutoff": {
           "value": "Average pace of 16:00 per mile; runners who fall behind may be asked onto a sweep vehicle",
           "source": "Pittsburgh Marathon site, marathon page",
-          "checked": "2026-12-27"
+          "checked": "2026-12-30"
         },
         "parking": {
           "value": "Downtown garages; P3R suggests the ParkPGH app for live space counts",
           "source": "Pittsburgh Marathon site, marathon page",
-          "checked": "2026-12-27"
+          "checked": "2026-12-30"
         }
       }
     },
@@ -135,37 +135,37 @@
         "50K"
       ],
       "url": "https://runsignup.com/Race/PA/Pittsburgh/HellHathNoFlurry",
-      "source": "RunSignUp race page (checked 2026-12-29): Sat Jan 2, 2027, 6 AM-noon, Algonquin Grove; Sign Up links live for every option; free entry, $20 donation suggested for Urban Impact",
+      "source": "RunSignUp race page (checked 2026-12-30): Sat Jan 2, 2027, 6 AM-noon, Algonquin Grove; Sign Up links live for every option; free entry, $20 donation suggested for Urban Impact",
       "facts": {
         "terrain": {
           "value": "Unmarked winter trails of Settlers Cabin Park on a loop of about 5 miles; no aid stations",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         },
         "elevation_gain": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         },
         "start_time": {
           "value": "6:00 AM (50K goal and casual miles); 8:00 AM and flexible 9:00 AM options",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         },
         "field_size": {
           "value": "Free entry; no cap published",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         },
         "cutoff": {
           "value": "Event ends at noon",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         },
         "parking": {
           "value": "Park at Algonquin Grove, where the event starts",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         }
       }
     },
@@ -224,38 +224,38 @@
         "20 Mi"
       ],
       "url": "https://runsignup.com/Race/PA/AllisonPark/FrozenGoatNorthParkTrailRunners",
-      "source": "RunSignUp race page (checked 2026-12-29): Sat Feb 6, 2027 at Parish Hill Barn, North Park; the 5-mile loop option (1-4 loops) is full with a waitlist; the nonstop 20+ mile Full Frozen Goat is still open with 4 spots left; sign-up free. North Park Trail Runners site (checked 2026-12-21) lists the Feb 6, 2027 date",
-      "note": "The loop entries (one to four 5-mile laps) filled in December and now take waitlist sign-ups only; the full nonstop route of 20-plus miles had 4 open spots on Dec 29.",
+      "source": "RunSignUp race page (checked 2026-12-30): Sat Feb 6, 2027 at Parish Hill Barn, North Park; the 5-mile loop option (1-4 loops) is full with a waitlist; the nonstop 20+ mile Full Frozen Goat is still open with 2 spots left; sign-up free. North Park Trail Runners site (checked 2026-12-21) lists the Feb 6, 2027 date",
+      "note": "The loop entries (one to four 5-mile laps) filled in December and now take waitlist sign-ups only; the full nonstop route of 20-plus miles had 2 open spots on Dec 30.",
       "facts": {
         "terrain": {
           "value": "Dirt trails with rocks and roots; mud or ice likely. Loop option is flagged and mapped (about 5 mi per loop); Full Frozen Goat is unmarked, self-supported and follows a lead runner",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         },
         "elevation_gain": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         },
         "start_time": {
           "value": "Full Frozen Goat 7:15 AM; Goat Loops 8:00 AM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         },
         "field_size": {
-          "value": "Goat Loops full (waitlist only); Full Frozen Goat 4 spots left",
+          "value": "Goat Loops full (waitlist only); Full Frozen Goat 2 spots left",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         },
         "cutoff": {
           "value": "Goat Loops: 6 hours for 1-4 loops; Full Frozen Goat: 13 min/mile pace or faster; everything closes at 2:00 PM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         },
         "parking": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         }
       }
     },
@@ -269,37 +269,37 @@
         "15.8 Mi"
       ],
       "url": "https://runsignup.com/Race/PA/Pittsburgh/NorthsideNemesis",
-      "source": "RunSignUp race page (checked 2026-12-27): Sat Mar 6, 2027, 8:00 AM from Millvale Riverfront Park, 70 Riverfront Drive; Sign Up link present, registration ends Mar 6, 2027 9:00 AM; free entry, donations welcome",
+      "source": "RunSignUp race page (checked 2026-12-30): Sat Mar 6, 2027, 8:00 AM from Millvale Riverfront Park, 70 Riverfront Drive; Sign Up link present, registration ends Mar 6, 2027 9:00 AM; free entry, donations welcome",
       "facts": {
         "terrain": {
           "value": "15.8-mile city route that climbs 42 sets of public steps",
           "source": "RunSignUp race page",
-          "checked": "2026-12-27"
+          "checked": "2026-12-30"
         },
         "elevation_gain": {
           "value": "About 3,600 ft",
           "source": "RunSignUp race page",
-          "checked": "2026-12-27"
+          "checked": "2026-12-30"
         },
         "start_time": {
           "value": "8:00 AM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-27"
+          "checked": "2026-12-30"
         },
         "field_size": {
           "value": "Free entry; no cap published",
           "source": "RunSignUp race page",
-          "checked": "2026-12-27"
+          "checked": "2026-12-30"
         },
         "cutoff": {
           "value": "No cutoff listed; the event window closes at 2:00 PM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-27"
+          "checked": "2026-12-30"
         },
         "parking": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-27"
+          "checked": "2026-12-30"
         }
       }
     },
@@ -541,37 +541,37 @@
         "26.2 Mi"
       ],
       "url": "https://runsignup.com/Race/PA/Ohiopyle/GreatAlleghenyOhiopyleMarathonRaceFestival",
-      "source": "RunSignUp race page (checked 2026-12-26): header and event date Sat May 1, 2027; marathon and half 7:30 AM, 5K 7:45 AM, 10K 8:45 AM, all windows end 1:30 PM; Sign Up buttons live; marathon/half price rises after Feb 23, 2027; 5K and 10K sign-up closes Apr 28, 2027 (some description text on the page is still from the 2026 edition)",
+      "source": "RunSignUp race page (checked 2026-12-30): header and event date Sat May 1, 2027; marathon and half 7:30 AM, 5K 7:45 AM, 10K 8:45 AM, all windows end 1:30 PM; Sign Up buttons live; marathon/half price rises after Feb 23, 2027; 5K and 10K sign-up closes Apr 28, 2027 (some description text on the page is still from the 2026 edition)",
       "facts": {
         "terrain": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "elevation_gain": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "start_time": {
           "value": "Marathon and half 7:30 AM; 5K 7:45 AM; 10K 8:45 AM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "field_size": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "cutoff": {
           "value": "Event window closes 1:30 PM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "parking": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         }
       }
     },
@@ -631,37 +631,37 @@
         "5K laps, 6 hours"
       ],
       "url": "https://runsignup.com/Race/PA/Gibsonia/OUTLASTPITTSBURGH",
-      "source": "RunSignUp race page (checked 2026-12-26): Sat May 29, 2027, 7 AM-1 PM from North Park, 9901 S Ridge Dr; one 5K lap per hour; Sign Up link live with 347 spots left; $90 early bird through Feb 28, 2027",
+      "source": "RunSignUp race page (checked 2026-12-30): Sat May 29, 2027, 7 AM-1 PM from North Park, 9901 S Ridge Dr; one 5K lap per hour; Sign Up link live with 343 spots left; $90 early bird through Feb 28, 2027",
       "facts": {
         "terrain": {
           "value": "Trail laps on dirt, rocks and roots with climbs, plus some pavement or gravel; course and start line may change",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "elevation_gain": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "start_time": {
           "value": "7:00 AM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "field_size": {
-          "value": "347 spots left",
+          "value": "343 spots left",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "cutoff": {
           "value": "Each 5K lap must be finished within its hour; a missed lap ends your race; event ends 1:00 PM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "parking": {
           "value": "Parking location given as a North Park map pin on the race page",
           "source": "RunSignUp race page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         }
       }
     },
@@ -812,37 +812,37 @@
         "37 Mi"
       ],
       "url": "https://www.rachelcarsontrails.org/challenge",
-      "source": "Rachel Carson Trails Conservancy challenge page (checked 2026-12-26): 30th Challenge on Saturday, June 19, 2027; 37-mile route from Harrison Hills Park plus 19- and 7-mile options, all finishing at North Park; registration opens March 1, 2027",
+      "source": "Rachel Carson Trails Conservancy challenge page (checked 2026-12-30): 30th Challenge on Saturday, June 19, 2027; 37-mile route from Harrison Hills Park plus 19- and 7-mile options, all finishing at North Park; registration opens March 1, 2027",
       "facts": {
         "terrain": {
           "value": "Primitive, ungraded trail with washouts, loose rock, gullies, wet stream crossings and many steep, direct climbs",
           "source": "Rachel Carson Trails Conservancy challenge page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "elevation_gain": {
           "value": null,
           "source": "Rachel Carson Trails Conservancy challenge page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "start_time": {
           "value": "37-mile Challenge starts at sunrise at Harrison Hills Park; start times for the 19- and 7-mile routes not yet posted",
           "source": "Rachel Carson Trails Conservancy challenge page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "field_size": {
           "value": null,
           "source": "Rachel Carson Trails Conservancy challenge page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "cutoff": {
           "value": "37-mile Challenge: finish by sunset (8:54 PM) or within 15 hr 4 min, whichever comes first",
           "source": "Rachel Carson Trails Conservancy challenge page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "parking": {
           "value": "Entry includes a shuttle from the North Park finish to check-in before sunrise, and an afternoon return to the start for finishers who parked there",
           "source": "Rachel Carson Trails Conservancy challenge page",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         }
       }
     },
@@ -1127,37 +1127,37 @@
         "10K"
       ],
       "url": "https://www.rungreatrace.com",
-      "source": "RunGreatRace.com (checked 2026-12-26): One GREAT Weekend September 25-26, 2027, Register button linked to the 2027 Race Roster event; that event (checked 2026-12-26) lists the 5K, 10K and Junior Great Race but still shows online registration closed; P3R races page (checked 2026-12-21) lists September 25-26, 2027",
+      "source": "RunGreatRace.com (checked 2026-12-30): One GREAT Weekend September 25-26, 2027, Register button linked to the 2027 Race Roster event; that event (checked 2026-12-30) lists the 5K, 10K and Junior Great Race but still shows online registration closed; P3R races page (checked 2026-12-21) lists September 25-26, 2027",
       "facts": {
         "terrain": {
           "value": null,
           "source": "RunGreatRace.com",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "elevation_gain": {
           "value": null,
           "source": "RunGreatRace.com",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "start_time": {
           "value": null,
           "source": "RunGreatRace.com",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "field_size": {
           "value": null,
           "source": "RunGreatRace.com",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "cutoff": {
           "value": null,
           "source": "RunGreatRace.com",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         },
         "parking": {
           "value": null,
           "source": "RunGreatRace.com",
-          "checked": "2026-12-26"
+          "checked": "2026-12-30"
         }
       }
     },
