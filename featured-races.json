@@ -12,7 +12,7 @@
         "26.2 Mi"
       ],
       "url": "https://raceroster.com/events/2027/125449/2027-dicks-sporting-goods-pittsburgh-marathon-weekend",
-      "source": "Race Roster event page (checked 2026-12-30): Weekend of Events May 1-2, 2027, Register button present; Pittsburgh Marathon site marathon page (checked 2026-12-30): marathon Sunday, May 2, 2027 at 7:00 AM, registration stated as open with a link to the same Race Roster event; P3R races page (checked 2026-12-21) lists the weekend as May 1-2, 2027",
+      "source": "Race Roster event page (checked 2026-12-30): Weekend of Events May 1-2, 2027, Register button present; Pittsburgh Marathon site marathon page (checked 2027-01-01): marathon Sunday, May 2, 2027 at 7:00 AM, 'Register for 2027' link to the same Race Roster event; P3R races page (checked 2026-12-21) lists the weekend as May 1-2, 2027",
       "spotlight": {
         "eyebrow": "Featured race",
         "title": "DICK'S Sporting Goods Pittsburgh Marathon Weekend",
@@ -90,37 +90,37 @@
         "5K"
       ],
       "url": "https://raceroster.com/events/2027/125449/2027-dicks-sporting-goods-pittsburgh-marathon-weekend",
-      "source": "Pittsburgh Marathon site 5K page (checked 2026-12-29): Saturday, May 1, 2027 at 7:30 AM, registration stated as open with a link to this Race Roster event",
+      "source": "Pittsburgh Marathon site 5K page (checked 2027-01-01): Saturday, May 1, 2027 at 7:30 AM; page states 2027 registration is open, with a 'Register now for 2027!' link to this Race Roster event",
       "facts": {
         "terrain": {
           "value": null,
           "source": "Pittsburgh Marathon site, 5K page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "elevation_gain": {
           "value": null,
           "source": "Pittsburgh Marathon site, 5K page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "start_time": {
           "value": "7:30 AM on West General Robinson Street next to PNC Park; finish on the Boulevard of the Allies near Point State Park",
           "source": "Pittsburgh Marathon site, 5K page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "field_size": {
           "value": null,
           "source": "Pittsburgh Marathon site, 5K page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "cutoff": {
           "value": "16:00 per mile; finish by 8:30 AM",
           "source": "Pittsburgh Marathon site, 5K page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "parking": {
           "value": "Several garages nearby; the organizer suggests the ParkPGH app for live space counts",
           "source": "Pittsburgh Marathon site, 5K page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         }
       }
     },
@@ -135,37 +135,37 @@
         "50K"
       ],
       "url": "https://runsignup.com/Race/PA/Pittsburgh/HellHathNoFlurry",
-      "source": "RunSignUp race page (checked 2026-12-31): Sat Jan 2, 2027, 6 AM-noon, Algonquin Grove; Sign Up links live for every option; free entry, $20 donation suggested for Urban Impact",
+      "source": "RunSignUp race page (checked 2027-01-01): Sat Jan 2, 2027, 6 AM-noon, Algonquin Grove; Sign Up links live for every option; free entry, $20 donation suggested for Urban Impact",
       "facts": {
         "terrain": {
           "value": "Unmarked winter trails of Settlers Cabin Park on a loop of about 5 miles; no aid stations",
           "source": "RunSignUp race page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         "elevation_gain": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         "start_time": {
           "value": "6:00 AM (50K goal and casual miles); 8:00 AM and flexible 9:00 AM options",
           "source": "RunSignUp race page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         "field_size": {
           "value": "Free entry; no cap published",
           "source": "RunSignUp race page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         "cutoff": {
           "value": "Event ends at noon",
           "source": "RunSignUp race page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         "parking": {
           "value": "Park at Algonquin Grove, where the event starts",
           "source": "RunSignUp race page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       }
     },
@@ -224,38 +224,38 @@
         "20 Mi"
       ],
       "url": "https://runsignup.com/Race/PA/AllisonPark/FrozenGoatNorthParkTrailRunners",
-      "source": "RunSignUp race page (checked 2026-12-31): Sat Feb 6, 2027 at Parish Hill Barn, North Park; both options now full: the 5-mile loop option (1-4 loops) takes waitlist sign-ups only and the nonstop 20+ mile Full Frozen Goat is full with its waitlist closed; sign-up free. North Park Trail Runners site (checked 2026-12-21) lists the Feb 6, 2027 date",
+      "source": "RunSignUp race page (checked 2027-01-01): Sat Feb 6, 2027 at Parish Hill Barn, North Park; both options now full: the 5-mile loop option (1-4 loops) takes waitlist sign-ups only and the nonstop 20+ mile Full Frozen Goat is full with its waitlist closed; sign-up free. North Park Trail Runners site (checked 2026-12-21) lists the Feb 6, 2027 date",
       "note": "Both options are now full. The loop entries (one to four 5-mile laps) filled in December and take waitlist sign-ups only; the nonstop route of 20-plus miles filled by Dec 31 and its waitlist is closed.",
       "facts": {
         "terrain": {
           "value": "Dirt trails with rocks and roots; mud or ice likely. Loop option is flagged and mapped (about 5 mi per loop); Full Frozen Goat is unmarked, self-supported and follows a lead runner",
           "source": "RunSignUp race page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         "elevation_gain": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         "start_time": {
           "value": "Full Frozen Goat 7:15 AM; Goat Loops 8:00 AM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         "field_size": {
           "value": "Goat Loops full (waitlist only); Full Frozen Goat full and its waitlist closed",
           "source": "RunSignUp race page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         "cutoff": {
           "value": "Goat Loops: 6 hours for 1-4 loops; Full Frozen Goat: 13 min/mile pace or faster; everything closes at 2:00 PM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         },
         "parking": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-01"
         }
       }
     },
@@ -360,37 +360,37 @@
         "50K"
       ],
       "url": "https://runsignup.com/Race/PA/Pittsburgh/LastTrailStandingRiseUpHero",
-      "source": "RunSignUp race page (checked 2026-12-29): Sun Apr 18, 2027, start/finish at Algonquin Shelter, 608 Ridge Road; 50K 8:30 AM, 25K 8:45 AM, 8 Mi 9:00 AM, 5K 9:15 AM; Sign Up link live, registration for each distance open until Apr 18, 2027 7:15 AM; the organizer notes the race usually sells out",
+      "source": "RunSignUp race page (checked 2027-01-01): Sun Apr 18, 2027, start/finish at Algonquin Shelter, 608 Ridge Road; 50K 8:30 AM, 25K 8:45 AM, 8 Mi 9:00 AM, 5K 9:15 AM; Sign Up link live, registration for each distance open until Apr 18, 2027 7:15 AM; the organizer notes the race usually sells out",
       "facts": {
         "terrain": {
           "value": "About 99% wooded trail with rocks, roots and rolling hills; well-marked, technical in places",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "elevation_gain": {
           "value": "25K about 2,300 ft; 50K about 4,600 ft",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "start_time": {
           "value": "50K 8:30 AM; 25K 8:45 AM; 8 Mi 9:00 AM; 5K 9:15 AM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "field_size": {
           "value": "No cap published; organizer says the race usually sells out",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "cutoff": {
           "value": "50K has a 9-hour limit; all distances must finish by 5:30 PM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "parking": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         }
       }
     },
@@ -493,38 +493,38 @@
         "50K"
       ],
       "url": "https://ultrasignup.com/register.aspx?did=145697",
-      "source": "UltraSignup event page (checked 2026-12-29): Sat Apr 24, 2027 from Camp Harmony, 1414 Plank Road, Hooversville; 50K solo and 4-person relay plus 30K at 8:00 AM, 10K at 9:00 AM; 10-hour cutoff; Register link present, online sign-up closes Apr 23, 2027; no refunds after Jan 1, 2027",
+      "source": "UltraSignup event page (checked 2027-01-01): Sat Apr 24, 2027 from Camp Harmony, 1414 Plank Road, Hooversville; 50K solo and 4-person relay plus 30K at 8:00 AM, 10K at 9:00 AM; 10-hour cutoff; registration open, online sign-up closes Apr 23, 2027; no refunds after Jan 1, 2027",
       "note": "A Somerset County trail race of one or two laps around Quemahoning Reservoir and across its dam, with pine singletrack, rocky stretches and stream crossings; the 50K climbs roughly 3,100 ft. Proceeds send local kids to Camp Harmony and support the Johnstown Running Club. Hooversville is roughly 60 miles east-southeast of downtown Pittsburgh in a straight line.",
       "facts": {
         "terrain": {
           "value": "Pine-forest singletrack with rolling hills, some rocky stretches and a few stream crossings",
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "elevation_gain": {
           "value": "50K about 3,100 ft over two laps",
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "start_time": {
           "value": "50K solo, 50K relay and 30K 8:00 AM; 10K 9:00 AM (check-in from 7:00 AM)",
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "field_size": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "cutoff": {
           "value": "10 hours",
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "parking": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         }
       }
     },
@@ -905,38 +905,38 @@
         "50 Mi"
       ],
       "url": "https://runsignup.com/Race/PA/Carnegie/HellHathNoHurryPA",
-      "source": "RunSignUp race page (checked 2026-12-28): Sat Jun 26, 2027; 50 Mi solo and relay 6:00 AM, 10K 8:00 AM, 50K 10:00 AM, 30K 2:00 PM, last lap by 6:00 PM, all events ending 8:00 PM; Sign Up links live at opening prices. The 2027 page names the start/finish as the Moccasin area of Settlers Cabin Park; the organizer site (checked 2026-12-17) gave Cayuga Shelter",
+      "source": "RunSignUp race page (checked 2026-12-28): Sat Jun 26, 2027; 50 Mi solo and relay 6:00 AM, 10K 8:00 AM, 50K 10:00 AM, 30K 2:00 PM, last lap by 6:00 PM, all events ending 8:00 PM; Sign Up links live at opening prices. Organizer site (checked 2027-01-01) confirms June 26, 2027, the same start times and limits, registration through RunSignUp, and gives the start/finish as Cayuga Shelter; the 2027 RunSignUp page (Dec 28 copy) named the Moccasin area",
       "note": "Every distance is laps of one 10K loop through Settlers Cabin Park, with staggered starts so all races finish together in the evening. 'Double Damnation' entries pair the morning 10K with the afternoon 30K or the 10K with the 50K.",
       "facts": {
         "terrain": {
-          "value": "Blazed 10K loop through Settlers Cabin Park, mostly singletrack with hills, roots and mud; few road crossings; direction of travel may change",
-          "source": "RunSignUp race page",
-          "checked": "2026-12-28"
+          "value": "10K loop through Settlers Cabin Park, mostly singletrack with hills, roots and mud; few road crossings; direction of travel may change",
+          "source": "Hell Hath No Hurry organizer site",
+          "checked": "2027-01-01"
         },
         "elevation_gain": {
           "value": null,
-          "source": "RunSignUp race page",
-          "checked": "2026-12-28"
+          "source": "Hell Hath No Hurry organizer site",
+          "checked": "2027-01-01"
         },
         "start_time": {
           "value": "50 Mi solo and relay 6:00 AM; 10K 8:00 AM; 50K 10:00 AM; 30K 2:00 PM",
-          "source": "RunSignUp race page",
-          "checked": "2026-12-28"
+          "source": "Hell Hath No Hurry organizer site",
+          "checked": "2027-01-01"
         },
         "field_size": {
           "value": null,
-          "source": "RunSignUp race page",
-          "checked": "2026-12-28"
+          "source": "Hell Hath No Hurry organizer site",
+          "checked": "2027-01-01"
         },
         "cutoff": {
           "value": "Final lap must start by 6:00 PM; all events end at 8:00 PM",
-          "source": "RunSignUp race page",
-          "checked": "2026-12-28"
+          "source": "Hell Hath No Hurry organizer site",
+          "checked": "2027-01-01"
         },
         "parking": {
           "value": null,
-          "source": "RunSignUp race page",
-          "checked": "2026-12-28"
+          "source": "Hell Hath No Hurry organizer site",
+          "checked": "2027-01-01"
         }
       }
     },
@@ -1039,37 +1039,37 @@
         "50 Mi"
       ],
       "url": "https://ultrasignup.com/register.aspx?did=144111",
-      "source": "UltraSignup event page (checked 2026-12-28): Sat Aug 28, 2027, 6:30 AM; 50-mile point-to-point on the Central section, starting at 170 State Street, Summerville and finishing at a farm near Smicksburg, solo or relay teams up to 5; 14-hour cutoff; registration opens Jan 8, 2027. Run by the Rachel Carson Trails Conservancy, whose own page still shows the 2026 race",
+      "source": "UltraSignup event page (checked 2027-01-01): Sat Aug 28, 2027, 6:30 AM; 50-mile point-to-point on the Central section, starting at 170 State Street, Summerville and finishing at a farm near Smicksburg, solo or relay teams up to 5; 14-hour cutoff; registration opens Jan 8, 2027. Run by the Rachel Carson Trails Conservancy, whose own page still shows the 2026 race",
       "facts": {
         "terrain": {
           "value": "Mix of singletrack and country dirt roads through Amish farmland",
           "source": "UltraSignup event page",
-          "checked": "2026-12-28"
+          "checked": "2027-01-01"
         },
         "elevation_gain": {
           "value": "About 7,100 ft",
           "source": "UltraSignup event page",
-          "checked": "2026-12-28"
+          "checked": "2027-01-01"
         },
         "start_time": {
           "value": "6:30 AM",
           "source": "UltraSignup event page",
-          "checked": "2026-12-28"
+          "checked": "2027-01-01"
         },
         "field_size": {
           "value": "Spots split 50/50 between women and men; relay teams of up to 5",
           "source": "UltraSignup event page",
-          "checked": "2026-12-28"
+          "checked": "2027-01-01"
         },
         "cutoff": {
           "value": "14 hours (finish by 8:30 PM)",
           "source": "UltraSignup event page",
-          "checked": "2026-12-28"
+          "checked": "2027-01-01"
         },
         "parking": {
           "value": "Race-morning parking at the finish basecamp (1145 Barnard Rd, Smicksburg), with a shuttle to the start",
           "source": "UltraSignup event page",
-          "checked": "2026-12-28"
+          "checked": "2027-01-01"
         }
       }
     },
@@ -1082,38 +1082,38 @@
         "10K laps, 24 hours"
       ],
       "url": "https://ultrasignup.com/register.aspx?did=146698",
-      "source": "UltraSignup event page (checked 2026-12-28): Fri Sep 10, 2027, 7:00 PM start, running 24 hours to Sat Sep 11 from Windy Knob (pavilion 3) on Moraine's South Shore; 10K loop with about 723 ft of climb; $75 entry; Register link present; online sign-up closes Sep 8, 2027, with race-day entry if the field isn't full",
+      "source": "UltraSignup event page (checked 2027-01-01): Fri Sep 10, 2027, 7:00 PM start, running 24 hours to Sat Sep 11 from Windy Knob (pavilion 3) on Moraine's South Shore; 10K loop with about 723 ft of climb; Register link present; online sign-up closes Sep 8, 2027, with race-day entry if the field isn't full; $75 entry (Dec 28 copy)",
       "note": "From the team behind the Glacier Ridge Trail races: one 6.2-mile lap of the Pleasant Valley, Hilltop and Sunken Garden trails, repeated as often as you like through a night and a day. Runners may arrive late or leave and come back, so it suits a first overnight effort as well as a full 24-hour push. Moraine State Park is about 40 miles north of downtown Pittsburgh.",
       "facts": {
         "terrain": {
           "value": "10K loop on the Pleasant Valley, Hilltop and Sunken Garden trails",
           "source": "UltraSignup event page",
-          "checked": "2026-12-28"
+          "checked": "2027-01-01"
         },
         "elevation_gain": {
           "value": "About 723 ft per 10K loop",
           "source": "UltraSignup event page",
-          "checked": "2026-12-28"
+          "checked": "2027-01-01"
         },
         "start_time": {
           "value": "Friday 7:00 PM",
           "source": "UltraSignup event page",
-          "checked": "2026-12-28"
+          "checked": "2027-01-01"
         },
         "field_size": {
           "value": "No cap published; race-day entry if the field isn't full",
           "source": "UltraSignup event page",
-          "checked": "2026-12-28"
+          "checked": "2027-01-01"
         },
         "cutoff": {
           "value": "Last loop must start by 6:00 PM Saturday; event ends 7:00 PM",
           "source": "UltraSignup event page",
-          "checked": "2026-12-28"
+          "checked": "2027-01-01"
         },
         "parking": {
           "value": "Packet pickup at the Sunken Garden lot, South Shore; crew parking limited, no roadside parking",
           "source": "UltraSignup event page",
-          "checked": "2026-12-28"
+          "checked": "2027-01-01"
         }
       }
     },
