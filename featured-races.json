@@ -81,50 +81,6 @@
       }
     },
     {
-      "name": "UPMC Health Plan | UPMC Sports Medicine Pittsburgh 5K (Marathon Weekend)",
-      "match": "Pittsburgh 5K",
-      "date": "2027-05-01",
-      "city": "North Shore to Downtown, Pittsburgh",
-      "state": "PA",
-      "distances": [
-        "5K"
-      ],
-      "url": "https://raceroster.com/events/2027/125449/2027-dicks-sporting-goods-pittsburgh-marathon-weekend",
-      "source": "Pittsburgh Marathon site 5K page (checked 2027-01-01): Saturday, May 1, 2027 at 7:30 AM; page states 2027 registration is open, with a 'Register now for 2027!' link to this Race Roster event",
-      "facts": {
-        "terrain": {
-          "value": null,
-          "source": "Pittsburgh Marathon site, 5K page",
-          "checked": "2027-01-01"
-        },
-        "elevation_gain": {
-          "value": null,
-          "source": "Pittsburgh Marathon site, 5K page",
-          "checked": "2027-01-01"
-        },
-        "start_time": {
-          "value": "7:30 AM on West General Robinson Street next to PNC Park; finish on the Boulevard of the Allies near Point State Park",
-          "source": "Pittsburgh Marathon site, 5K page",
-          "checked": "2027-01-01"
-        },
-        "field_size": {
-          "value": null,
-          "source": "Pittsburgh Marathon site, 5K page",
-          "checked": "2027-01-01"
-        },
-        "cutoff": {
-          "value": "16:00 per mile; finish by 8:30 AM",
-          "source": "Pittsburgh Marathon site, 5K page",
-          "checked": "2027-01-01"
-        },
-        "parking": {
-          "value": "Several garages nearby; the organizer suggests the ParkPGH app for live space counts",
-          "source": "Pittsburgh Marathon site, 5K page",
-          "checked": "2027-01-01"
-        }
-      }
-    },
-    {
       "name": "Hell Hath No Flurry (5-mile trail loops, up to 50K)",
       "match": "Hell Hath No Flurry",
       "date": "2027-01-02",
@@ -135,37 +91,37 @@
         "50K"
       ],
       "url": "https://runsignup.com/Race/PA/Pittsburgh/HellHathNoFlurry",
-      "source": "RunSignUp race page (checked 2027-01-01): Sat Jan 2, 2027, 6 AM-noon, Algonquin Grove; Sign Up links live for every option; free entry, $20 donation suggested for Urban Impact",
+      "source": "RunSignUp race page (checked 2027-01-02): Sat Jan 2, 2027, 6 AM-noon, Algonquin Grove; Sign Up links live for every option; free entry, $20 donation suggested for Urban Impact",
       "facts": {
         "terrain": {
           "value": "Unmarked winter trails of Settlers Cabin Park on a loop of about 5 miles; no aid stations",
           "source": "RunSignUp race page",
-          "checked": "2027-01-01"
+          "checked": "2027-01-02"
         },
         "elevation_gain": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2027-01-01"
+          "checked": "2027-01-02"
         },
         "start_time": {
           "value": "6:00 AM (50K goal and casual miles); 8:00 AM and flexible 9:00 AM options",
           "source": "RunSignUp race page",
-          "checked": "2027-01-01"
+          "checked": "2027-01-02"
         },
         "field_size": {
           "value": "Free entry; no cap published",
           "source": "RunSignUp race page",
-          "checked": "2027-01-01"
+          "checked": "2027-01-02"
         },
         "cutoff": {
           "value": "Event ends at noon",
           "source": "RunSignUp race page",
-          "checked": "2027-01-01"
+          "checked": "2027-01-02"
         },
         "parking": {
           "value": "Park at Algonquin Grove, where the event starts",
           "source": "RunSignUp race page",
-          "checked": "2027-01-01"
+          "checked": "2027-01-02"
         }
       }
     },
@@ -180,37 +136,37 @@
         "10K"
       ],
       "url": "https://raceroster.com/events/2027/167179/dicks-sporting-goods-pittsburgh-marathon-weekend-kickoff-training-run",
-      "source": "Race Roster event page (checked 2026-12-31): Sat Jan 9, 2027, 8 AM, 15th Street Plaza, 1501 Waterfront Place; free; Register button present. Pittsburgh Marathon site Kickoff Training Run page (checked 2026-12-27): same date, time and place, 5K or 10K with pace groups, 'Register for free' link to the Race Roster event",
+      "source": "Race Roster event page (checked 2027-01-02): Sat Jan 9, 2027, 8 AM, 15th Street Plaza, 1501 Waterfront Place; free; Register button present. Pittsburgh Marathon site Kickoff Training Run page (checked 2026-12-27): same date, time and place, 5K or 10K with pace groups, 'Register for free' link to the Race Roster event",
       "facts": {
         "terrain": {
           "value": "Two routes of about 5K and 10K, mapped on RunGo; walking pace groups offered",
           "source": "Race Roster event page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-02"
         },
         "elevation_gain": {
           "value": null,
           "source": "Race Roster event page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-02"
         },
         "start_time": {
           "value": "8:00 AM",
           "source": "Race Roster event page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-02"
         },
         "field_size": {
           "value": "Free entry; no cap published",
           "source": "Race Roster event page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-02"
         },
         "cutoff": {
           "value": null,
           "source": "Race Roster event page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-02"
         },
         "parking": {
           "value": null,
           "source": "Race Roster event page",
-          "checked": "2026-12-31"
+          "checked": "2027-01-02"
         }
       }
     },
@@ -224,38 +180,38 @@
         "20 Mi"
       ],
       "url": "https://runsignup.com/Race/PA/AllisonPark/FrozenGoatNorthParkTrailRunners",
-      "source": "RunSignUp race page (checked 2027-01-01): Sat Feb 6, 2027 at Parish Hill Barn, North Park; both options now full: the 5-mile loop option (1-4 loops) takes waitlist sign-ups only and the nonstop 20+ mile Full Frozen Goat is full with its waitlist closed; sign-up free. North Park Trail Runners site (checked 2026-12-21) lists the Feb 6, 2027 date",
+      "source": "RunSignUp race page (checked 2027-01-02): Sat Feb 6, 2027 at Parish Hill Barn, North Park; both options now full: the 5-mile loop option (1-4 loops) takes waitlist sign-ups only and the nonstop 20+ mile Full Frozen Goat is full with its waitlist closed; sign-up free. North Park Trail Runners site (checked 2026-12-21) lists the Feb 6, 2027 date",
       "note": "Both options are now full. The loop entries (one to four 5-mile laps) filled in December and take waitlist sign-ups only; the nonstop route of 20-plus miles filled by Dec 31 and its waitlist is closed.",
       "facts": {
         "terrain": {
           "value": "Dirt trails with rocks and roots; mud or ice likely. Loop option is flagged and mapped (about 5 mi per loop); Full Frozen Goat is unmarked, self-supported and follows a lead runner",
           "source": "RunSignUp race page",
-          "checked": "2027-01-01"
+          "checked": "2027-01-02"
         },
         "elevation_gain": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2027-01-01"
+          "checked": "2027-01-02"
         },
         "start_time": {
           "value": "Full Frozen Goat 7:15 AM; Goat Loops 8:00 AM",
           "source": "RunSignUp race page",
-          "checked": "2027-01-01"
+          "checked": "2027-01-02"
         },
         "field_size": {
           "value": "Goat Loops full (waitlist only); Full Frozen Goat full and its waitlist closed",
           "source": "RunSignUp race page",
-          "checked": "2027-01-01"
+          "checked": "2027-01-02"
         },
         "cutoff": {
           "value": "Goat Loops: 6 hours for 1-4 loops; Full Frozen Goat: 13 min/mile pace or faster; everything closes at 2:00 PM",
           "source": "RunSignUp race page",
-          "checked": "2027-01-01"
+          "checked": "2027-01-02"
         },
         "parking": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2027-01-01"
+          "checked": "2027-01-02"
         }
       }
     },
@@ -269,37 +225,37 @@
         "15.8 Mi"
       ],
       "url": "https://runsignup.com/Race/PA/Pittsburgh/NorthsideNemesis",
-      "source": "RunSignUp race page (checked 2026-12-30): Sat Mar 6, 2027, 8:00 AM from Millvale Riverfront Park, 70 Riverfront Drive; Sign Up link present, registration ends Mar 6, 2027 9:00 AM; free entry, donations welcome",
+      "source": "RunSignUp race page (checked 2027-01-02): Sat Mar 6, 2027, 8:00 AM from Millvale Riverfront Park, 70 Riverfront Drive; Sign Up link present, registration ends Mar 6, 2027 9:00 AM; free entry, donations welcome",
       "facts": {
         "terrain": {
           "value": "15.8-mile city route that climbs 42 sets of public steps",
           "source": "RunSignUp race page",
-          "checked": "2026-12-30"
+          "checked": "2027-01-02"
         },
         "elevation_gain": {
           "value": "About 3,600 ft",
           "source": "RunSignUp race page",
-          "checked": "2026-12-30"
+          "checked": "2027-01-02"
         },
         "start_time": {
           "value": "8:00 AM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-30"
+          "checked": "2027-01-02"
         },
         "field_size": {
           "value": "Free entry; no cap published",
           "source": "RunSignUp race page",
-          "checked": "2026-12-30"
+          "checked": "2027-01-02"
         },
         "cutoff": {
           "value": "No cutoff listed; the event window closes at 2:00 PM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-30"
+          "checked": "2027-01-02"
         },
         "parking": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-30"
+          "checked": "2027-01-02"
         }
       }
     },
@@ -313,37 +269,37 @@
         "5K"
       ],
       "url": "https://p3r.org/races/pittsburgh-parade-day-dash",
-      "source": "P3R race page (checked 2026-12-30): March 13, 2027, 5K and 1-mile family run; 2027 registration not yet open (mailing list only, no 2027 sign-up link); P3R races list (checked 2026-12-24) shows March 13, 2027",
+      "source": "P3R race page (checked 2027-01-02): March 13, 2027, 5K and 1-mile family run; 2027 registration not yet open (mailing list only, no 2027 sign-up link); P3R races list (checked 2026-12-24) shows March 13, 2027",
       "facts": {
         "terrain": {
           "value": null,
           "source": "P3R race page",
-          "checked": "2026-12-30"
+          "checked": "2027-01-02"
         },
         "elevation_gain": {
           "value": null,
           "source": "P3R race page",
-          "checked": "2026-12-30"
+          "checked": "2027-01-02"
         },
         "start_time": {
           "value": null,
           "source": "P3R race page",
-          "checked": "2026-12-30"
+          "checked": "2027-01-02"
         },
         "field_size": {
           "value": null,
           "source": "P3R race page",
-          "checked": "2026-12-30"
+          "checked": "2027-01-02"
         },
         "cutoff": {
           "value": null,
           "source": "P3R race page",
-          "checked": "2026-12-30"
+          "checked": "2027-01-02"
         },
         "parking": {
           "value": null,
           "source": "P3R race page",
-          "checked": "2026-12-30"
+          "checked": "2027-01-02"
         }
       }
     },
@@ -529,6 +485,50 @@
       }
     },
     {
+      "name": "UPMC Health Plan | UPMC Sports Medicine Pittsburgh 5K (Marathon Weekend)",
+      "match": "Pittsburgh 5K",
+      "date": "2027-05-01",
+      "city": "North Shore to Downtown, Pittsburgh",
+      "state": "PA",
+      "distances": [
+        "5K"
+      ],
+      "url": "https://raceroster.com/events/2027/125449/2027-dicks-sporting-goods-pittsburgh-marathon-weekend",
+      "source": "Pittsburgh Marathon site 5K page (checked 2027-01-01): Saturday, May 1, 2027 at 7:30 AM; page states 2027 registration is open, with a 'Register now for 2027!' link to this Race Roster event",
+      "facts": {
+        "terrain": {
+          "value": null,
+          "source": "Pittsburgh Marathon site, 5K page",
+          "checked": "2027-01-01"
+        },
+        "elevation_gain": {
+          "value": null,
+          "source": "Pittsburgh Marathon site, 5K page",
+          "checked": "2027-01-01"
+        },
+        "start_time": {
+          "value": "7:30 AM on West General Robinson Street next to PNC Park; finish on the Boulevard of the Allies near Point State Park",
+          "source": "Pittsburgh Marathon site, 5K page",
+          "checked": "2027-01-01"
+        },
+        "field_size": {
+          "value": null,
+          "source": "Pittsburgh Marathon site, 5K page",
+          "checked": "2027-01-01"
+        },
+        "cutoff": {
+          "value": "16:00 per mile; finish by 8:30 AM",
+          "source": "Pittsburgh Marathon site, 5K page",
+          "checked": "2027-01-01"
+        },
+        "parking": {
+          "value": "Several garages nearby; the organizer suggests the ParkPGH app for live space counts",
+          "source": "Pittsburgh Marathon site, 5K page",
+          "checked": "2027-01-01"
+        }
+      }
+    },
+    {
       "name": "Great Allegheny Ohiopyle Marathon Race Festival",
       "match": "Great Allegheny",
       "date": "2027-05-01",
@@ -587,37 +587,37 @@
         "50 Mi"
       ],
       "url": "https://ultrasignup.com/register.aspx?did=147064",
-      "source": "UltraSignup event page (checked 2026-12-29): Sat May 8, 2027, McDanels Launch, Moraine State Park; 50 Mi, 50 Mi relay, 50K, 20 Mi; entry fees step up after Feb 14, 2027; registration closes May 6, 2027",
+      "source": "UltraSignup event page (checked 2026-12-30): Sat May 8, 2027, McDanels Launch, Moraine State Park; 50 Mi, 50 Mi relay, 50K, 20 Mi; entry fees step up after Feb 14, 2027; registration closes May 6, 2027",
       "facts": {
         "terrain": {
           "value": "Out-and-back courses mostly on the blue-blazed Glacier Ridge / North Country Trail between Moraine State Park and Jennings",
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         },
         "elevation_gain": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         },
         "start_time": {
           "value": "50 Mi and relay 6:00 AM; 50K 7:00 AM; 20 Mi 8:00 AM",
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         },
         "field_size": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         },
         "cutoff": {
           "value": "Noon cutoff at Jennings (50K, 50 Mi); 20 Mi finish 4:00 PM; 50K finish 5:00 PM; 50 Mi finish 8:00 PM, with intermediate cutoffs at miles 32 and 40.7",
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         },
         "parking": {
           "value": "Start at McDanels Boat Launch; parking is tightest at the Upper 528 aid station, along the boat-launch road",
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2026-12-30"
         }
       }
     },
@@ -677,37 +677,37 @@
         "13.1 Mi"
       ],
       "url": "https://runsignup.com/Race/WV/Wheeling/OgdenNewspapersHalfMarathonClassic",
-      "source": "RunSignUp race page (checked 2026-12-29): Sat May 29, 2027; half marathon run and walk 7:10 AM, 5K 7:40 AM, 1-mile fun run 8:00 AM; sign-up live; half and 5K prices rise after Jan 31, 2027",
+      "source": "RunSignUp race page (checked 2027-01-02): Sat May 29, 2027; half marathon run and walk 7:10 AM, 5K 7:40 AM, 1-mile fun run 8:00 AM; sign-up live; half and 5K prices rise after Jan 31, 2027",
       "facts": {
         "terrain": {
           "value": "Half marathon course known for its elevation changes",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-02"
         },
         "elevation_gain": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-02"
         },
         "start_time": {
           "value": "Half run 7:10 AM; half walk 7:12 AM; 5K run 7:40 AM; 5K walk 7:50 AM; 1-mile fun run 8:00 AM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-02"
         },
         "field_size": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-02"
         },
         "cutoff": {
           "value": "Half marathon course closes 11:15 AM",
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-02"
         },
         "parking": {
           "value": null,
           "source": "RunSignUp race page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-02"
         }
       }
     },
@@ -721,37 +721,37 @@
         "10K"
       ],
       "url": "https://www.movemint.cc/events/frick_park_race_1_2027_2027",
-      "source": "Movemint registration page (checked 2026-12-14, date re-confirmed 2026-12-29): Frick Park Race #1 (2027), June 2, 2027 in Pittsburgh, opening night of a three-race series on the park's trails. The GoTrail listing (checked 2026-12-14) gives 5K and 10K courses starting on Reynolds Street across from the Frick museum lot, with races #2 and #3 on June 9 and June 16, 2027",
+      "source": "Movemint registration page (checked 2026-12-14, date re-confirmed 2027-01-01): Frick Park Race #1 (2027), June 2, 2027 in Pittsburgh, opening night of a three-race series on the park's trails. The GoTrail listing (checked 2026-12-14) gives 5K and 10K courses starting on Reynolds Street across from the Frick museum lot, with races #2 and #3 on June 9 and June 16, 2027",
       "facts": {
         "terrain": {
           "value": null,
           "source": "Movemint registration page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "elevation_gain": {
           "value": null,
           "source": "Movemint registration page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "start_time": {
           "value": null,
           "source": "Movemint registration page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "field_size": {
           "value": null,
           "source": "Movemint registration page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "cutoff": {
           "value": null,
           "source": "Movemint registration page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         },
         "parking": {
           "value": null,
           "source": "Movemint registration page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-01"
         }
       }
     },
@@ -766,38 +766,38 @@
         "70.5 Mi"
       ],
       "url": "https://ultrasignup.com/register.aspx?eid=55",
-      "source": "UltraSignup event page (checked 2026-12-29): Sat Jun 12, 2027; starts at Laurel Ridge State Park, Ohiopyle; 70.5 Mi solo marked sold out after its three entry windows, free waitlist open; 50K and 70.5 relay still open, 50K relay down to 3 team spots; fees rise after Mar 31, 2027; registration closes Jun 10, 2027. Western States qualifying-race list (wser.org, checked 2026-12-09) includes Laurel Highlands 70.5M, June 2027, 22-hour limit",
-      "note": "The 70.5-mile solo race is sold out for 2027; UltraSignup now offers a free waitlist. The 50K (Ohiopyle to near Route 31) and the 70.5 relay were still taking entries on Dec 29, and the 50K relay was down to its last 3 team spots.",
+      "source": "UltraSignup event page (checked 2027-01-02): Sat Jun 12, 2027; starts at Laurel Ridge State Park, Ohiopyle; 70.5 Mi solo marked sold out after its three entry windows, free waitlist open; 50K and 70.5 relay still open, 50K relay down to 3 team spots; fees rise after Mar 31, 2027; registration closes Jun 10, 2027. Western States qualifying-race list (wser.org, checked 2026-12-09) includes Laurel Highlands 70.5M, June 2027, 22-hour limit",
+      "note": "The 70.5-mile solo race is sold out for 2027; UltraSignup now offers a free waitlist. The 50K (Ohiopyle to near Route 31) and the 70.5 relay were still taking entries on Jan 2, and the 50K relay was down to its last 3 team spots.",
       "facts": {
         "terrain": {
           "value": "Point-to-point on the Laurel Highlands Hiking Trail; the 70.5 runs its full length to Route 56 in Seward",
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-02"
         },
         "elevation_gain": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-02"
         },
         "start_time": {
           "value": "70.5 Mi solo and relay 5:30 AM; 50K solo and relay 7:30 AM",
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-02"
         },
         "field_size": {
           "value": "70.5 Mi: 210 spots, sold out (free waitlist open); 50K: 250 spots; 15 team spots in each relay, with 3 left in the 50K relay",
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-02"
         },
         "cutoff": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-02"
         },
         "parking": {
           "value": null,
           "source": "UltraSignup event page",
-          "checked": "2026-12-29"
+          "checked": "2027-01-02"
         }
       }
     },
